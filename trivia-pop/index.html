@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trivia POP!</title>
+<style>
+:root{--bg:#fff6e5;--fg:#1d1233;--card:#fff;--pop:#ff3d81;--sun:#ffd23f;--ok:#137a4b;--no:#b3261e;--line:#1d1233}
+@media(prefers-color-scheme:dark){:root{--bg:#171029;--fg:#fdf3ff;--card:#251b40;--line:#fdf3ff;--ok:#63e0a4;--no:#ff8a80}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.45 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:16px 16px 48px}
+h1{font-size:2.4rem;margin:8px 0 16px;letter-spacing:-.03em}h1 b{color:var(--pop)}
+.card{background:var(--card);border:2px solid var(--line);border-radius:16px;box-shadow:5px 5px 0 var(--pop);padding:16px;margin-bottom:18px}
+button,select,input[type=number]{font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 14px;min-height:44px}
+button{cursor:pointer}button:focus-visible{outline:3px solid var(--sun)}
+.go{background:var(--pop);color:#fff;font-weight:800;width:100%}
+.ch{display:block;width:100%;text-align:left;margin:10px 0}
+.ch.ok{border-color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok)}.ch.no{border-color:var(--no);box-shadow:inset 0 0 0 2px var(--no)}
+label{display:block;margin:10px 0}.small{font-size:.85rem;opacity:.8}a{color:inherit}
+.bar{display:flex;justify-content:space-between;margin-bottom:10px;font-weight:700}
+.beta{background:var(--sun);color:#1d1233;border-radius:6px;padding:1px 6px;font-size:.75rem}
+</style></head><body><main>
+<h1>Trivia <b>POP!</b></h1><div id="view">Loading…</div>
+</main>
+<script>
+const $=s=>document.querySelector(s), view=$('#view');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+let libs=[], game=null;
+function ok(L){return L&&L.id&&L.name&&L.sources&&Array.isArray(L.questions)&&L.questions.every(q=>q.q&&q.choices?.length===4&&q.choices[q.answer]!==undefined&&Array.isArray(q.sources))}
+function add(L){if(!ok(L))throw Error('Not a Trivia POP! library');libs=libs.filter(x=>x.id!==L.id).concat(L)}
+async function load(){
+  if(window.EMBEDDED){window.EMBEDDED.forEach(add)}
+  else{const m=await (await fetch('libraries/manifest.json')).json();
+    for(const f of m.libraries)add(await (await fetch('libraries/'+f)).json())}
+  menu();
+}
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const beta=L=>L.status==='beta'?`<b class="beta" title="${esc(L.statusNote||'')}">BETA</b>`:'';
+function menu(msg=''){
+  view.innerHTML=`<div class="card"><strong>Pick your subjects</strong>
+  ${libs.map((L,i)=>`<label><input type="checkbox" class="lib" value="${i}" ${i?'':'checked'}> ${esc(L.name)} ${beta(L)} <span class="small">(${L.questions.length} questions)</span></label>`).join('')}
+  <label>Category <select id="cat"></select></label>
+  <label>Questions per round <select id="len"><option>10</option><option>20</option><option>50</option></select></label>
+  <label>Spoiler guard, Digital Circus: seen through <select id="ep"><option value="99">everything</option>${[0,1,2,3,4,5,6,7,8].map(n=>`<option value="${n}">${n?'episode '+n:'none yet'}</option>`).join('')}</select></label>
+  <label>Spoiler guard, One Piece: read through chapter <input type="number" id="chap" min="1" placeholder="all" style="width:8em"></label>
+  ${libs.filter(L=>L.status==='beta').map(L=>`<p class="small">${beta(L)} ${esc(L.name)}: ${esc(L.statusNote||'')}</p>`).join('')}
+  <p class="small">The One Piece guard hides characters by first appearance. Bounties and other facts about them may still reflect later chapters.</p>
+  <button class="go" id="start">Start round</button><p class="small" role="status">${esc(msg)}</p></div>
+  <div class="card"><strong>Add a library</strong><p class="small">Load a .json library file for this session.</p><input type="file" id="file" accept=".json"></div>`;
+  const picked=()=>[...document.querySelectorAll('.lib:checked')].map(e=>libs[e.value]);
+  const cats=()=>{$('#cat').innerHTML=['All',...new Set(picked().flatMap(L=>L.questions.map(q=>q.category)))].map(c=>`<option>${esc(c)}</option>`).join('')};
+  document.querySelectorAll('.lib').forEach(e=>e.onchange=cats);cats();
+  $('#file').onchange=async e=>{try{add(JSON.parse(await e.target.files[0].text()));menu('Library added.')}catch(err){menu('Could not load that file: '+err.message)}};
+  $('#start').onclick=()=>{
+    const ep=+$('#ep').value, ch=+$('#chap').value||Infinity, cat=$('#cat').value;
+    const pool=picked().flatMap(L=>L.questions.filter(q=>(cat==='All'||q.category===cat)
+      &&!(L.id==='tadc'&&ep<99&&(q.spoiler||0)>ep)&&!(ch<Infinity&&L.id==='one-piece'&&(!q.chapter||q.chapter>ch))).map(q=>({q,L})));
+    if(!pool.length)return menu('No questions match those settings.');
+    // draw evenly across categories so large ones don't dominate
+    const by={};shuffle(pool).forEach(x=>(by[x.L.id+x.q.category]??=[]).push(x));
+    const out=[],g=shuffle(Object.values(by)),n=Math.min(+$('#len').value,pool.length);
+    while(out.length<n)for(const a of g){if(a.length&&out.length<n)out.push(a.pop())}
+    game={list:shuffle(out),i:0,score:0,streak:0,key:'best:'+picked().map(L=>L.id).join('+')+':'+n};ask();
+  };
+}
+function ask(){
+  const {q,L}=game.list[game.i], order=shuffle([0,1,2,3]);
+  view.innerHTML=`<div class="bar"><span>${game.i+1} / ${game.list.length}</span><span>Score ${game.score} · Streak ${game.streak}</span></div>
+  <div class="card"><div class="small">${esc(L.name)} ${beta(L)} · ${esc(q.category)}</div><h2>${esc(q.q)}</h2>
+  ${order.map(i=>`<button class="ch" data-i="${i}">${esc(q.choices[i])}</button>`).join('')}<div id="after" role="status"></div></div>
+  <button id="quit">Back to menu</button>`;
+  $('#quit').onclick=()=>menu();
+  view.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{
+    const right=+b.dataset.i===q.answer;
+    view.querySelectorAll('.ch').forEach(x=>{x.disabled=true;if(+x.dataset.i===q.answer){x.classList.add('ok');x.textContent='✓ '+x.textContent}});
+    if(right){game.score++;game.streak++}else{game.streak=0;b.classList.add('no');b.textContent='✗ '+b.textContent}
+    $('#after').innerHTML=`<p><strong>${right?'POP! Correct.':'Not quite.'}</strong></p><p class="small">Sources: ${q.sources.map(s=>{const x=L.sources[s]||{};return /^https:\/\//.test(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name||s)}).join(' · ')}</p><button class="go" id="next">${game.i+1<game.list.length?'Next':'See score'}</button>`;
+    $('#next').onclick=()=>{++game.i<game.list.length?ask():end()};
+  });
+}
+function end(){
+  const best=Math.max(+store.get(game.key)||0,game.score);store.set(game.key,best);
+  view.innerHTML=`<div class="card"><h2>${game.score} / ${game.list.length}</h2><p>Best for this setup: ${best}</p><button class="go" id="again">Play again</button></div>`;
+  $('#again').onclick=()=>menu();
+}
+load().catch(e=>view.textContent='Could not load libraries. Serve this folder over HTTP (e.g. python3 -m http.server). '+e.message);
+</script></body></html>

@@ -1,0 +1,1905 @@
+{
+ "id": "tadc",
+ "name": "The Amazing Digital Circus",
+ "description": "The Glitch Productions web series by Gooseworx.",
+ "version": "1.1.0",
+ "status": "beta",
+ "statusNote": "Some answers rest on fan-made episode transcripts or quotes plus one secondary source.",
+ "compiled": "2026-12-30",
+ "sources": {
+  "WP": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus"
+  },
+  "TVDB": {
+   "name": "TheTVDB",
+   "url": "https://www.thetvdb.com/series/the-amazing-digital-circus/allseasons/official"
+  },
+  "TVT": {
+   "name": "TV Tropes",
+   "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/TheAmazingDigitalCircus"
+  },
+  "MS": {
+   "name": "The Mary Sue",
+   "url": "https://themarysue.com/complete-the-amazing-digital-circus-cast-list/"
+  },
+  "RG": {
+   "name": "TheReviewGeek",
+   "url": "https://www.thereviewgeek.com/theamazingdigitalcircus-s1endingexplained/"
+  },
+  "SMG": {
+   "name": "SMG4 Wiki (Fandom)",
+   "url": "https://supermarioglitchy4.fandom.com/wiki/THE_AMAZING_DIGITAL_CIRCUS_-_EP_1:_PILOT"
+  },
+  "SIMKL": {
+   "name": "Simkl",
+   "url": "https://simkl.com/tv/2275259/the-amazing-digital-circus/memos/"
+  },
+  "EB": {
+   "name": "El-Balad",
+   "url": "https://www.el-balad.com/16892508"
+  },
+  "CJ": {
+   "name": "Celluloid Junkie",
+   "url": "https://celluloidjunkie.com/?p=116196"
+  },
+  "WON": {
+   "name": "What's on Netflix",
+   "url": "https://whats-on-netflix.com/news/the-amazing-digital-circus-the-last-act-coming-to-netflix-in-june-2026"
+  },
+  "DEN": {
+   "name": "Denfaminico Gamer",
+   "url": "https://news.denfaminicogamer.jp/news/261205i"
+  },
+  "BS": {
+   "name": "BetaSeries",
+   "url": "https://www.betaseries.com/en/show/the-amazing-digital-circus"
+  },
+  "VAM": {
+   "name": "V&A Mused",
+   "url": "https://www.vam.ac.uk/mused/films-shows/6-fun-facts-amazing-digital-circus/"
+  },
+  "CB": {
+   "name": "ComicBook.com",
+   "url": "https://comicbook.com/tv-shows/list/the-amazing-digital-circus-every-main-characters-ending-ranked/"
+  },
+  "FB": {
+   "name": "Filmibeat",
+   "url": "https://www.filmibeat.com/the-amazing-digital-circus-sideshow-season-1-ws-7450.html"
+  },
+  "TR3": {
+   "name": "Episode 3 fan transcript (TADC Wiki)",
+   "url": "https://tadc.fandom.com/wiki/The_Mystery_Of_Mildenhall_Manor/Transcript"
+  },
+  "TR5": {
+   "name": "Episode 5 fan transcript, excerpt (TADC Wiki)",
+   "url": "https://tadc.fandom.com/wiki/Untitled/Transcript"
+  },
+  "TR6": {
+   "name": "Episode 6 dialogue excerpt (SMG4 Wiki transcript)",
+   "url": "https://supermarioglitchy4.fandom.com/wiki/THE_AMAZING_DIGITAL_CIRCUS_-_Ep_6:_They_All_Get_Guns/Transcript"
+  },
+  "TR7": {
+   "name": "Episode 7 fan transcript, excerpt (TADC Wiki)",
+   "url": "https://tadc.fandom.com/wiki/Beach_Episode/Transcript"
+  },
+  "EPQ2": {
+   "name": "Episode 2 quoted dialogue (TADC Wiki)",
+   "url": "https://tadc.fandom.com/wiki/Candy_Carrier_Chaos!"
+  },
+  "EPQ4": {
+   "name": "Episode 4 quoted dialogue (TADC Wiki)",
+   "url": "https://tadc.fandom.com/wiki/Fast_Food_Masquerade"
+  },
+  "WQ": {
+   "name": "Wikiquote episode quotes",
+   "url": "https://en.wikiquote.org/wiki/The_Amazing_Digital_Circus"
+  },
+  "TVM": {
+   "name": "TVmaze",
+   "url": "https://www.tvmaze.com/shows/72128/the-amazing-digital-circus/episodeguide"
+  },
+  "TVTA": {
+   "name": "TV Tropes",
+   "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/Awesome/TheAmazingDigitalCircus"
+  },
+  "TVTR": {
+   "name": "TV Tropes recap",
+   "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheAmazingDigitalCircusE6TheyAllGetGuns"
+  }
+ },
+ "questions": [
+  {
+   "id": "tadc-0001",
+   "category": "Episodes",
+   "q": "What is the title of episode 1?",
+   "choices": [
+    "Pilot",
+    "The Big Top",
+    "Welcome to the Circus",
+    "Pomni's Arrival"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0002",
+   "category": "Episodes",
+   "q": "What is the title of episode 2?",
+   "choices": [
+    "Candy Carrier Chaos!",
+    "Syrup Bandit Showdown!",
+    "Sweet Tooth Heist!",
+    "Gumdrop Getaway!"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0003",
+   "category": "Episodes",
+   "q": "What is the title of episode 3?",
+   "choices": [
+    "The Mystery of Mildenhall Manor",
+    "The Haunting of Hollow House",
+    "The Secret of Spudsy's",
+    "The Curse of the Cellar"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0004",
+   "category": "Episodes",
+   "q": "What is the title of episode 4?",
+   "choices": [
+    "Fast Food Masquerade",
+    "Burger Bedlam",
+    "Drive-Thru Disaster",
+    "Service With a Smile"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0005",
+   "category": "Episodes",
+   "q": "What is the title of episode 5?",
+   "choices": [
+    "Untitled",
+    "Lightning Round",
+    "The Suggestion Box",
+    "Odds and Ends"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0006",
+   "category": "Episodes",
+   "q": "What is the title of episode 6?",
+   "choices": [
+    "They All Get Guns",
+    "Battle Royale",
+    "Lock and Load",
+    "The Award Show"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0007",
+   "category": "Episodes",
+   "q": "What is the title of episode 7?",
+   "choices": [
+    "Beach Episode",
+    "Sun, Sand and Circus",
+    "Shore Leave",
+    "The Great Escape"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0008",
+   "category": "Episodes",
+   "q": "What is the title of episode 8?",
+   "choices": [
+    "hjsakldfhl",
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ],
+   "spoiler": 8
+  },
+  {
+   "id": "tadc-0009",
+   "category": "Episodes",
+   "q": "What is the title of episode 9, the finale?",
+   "choices": [
+    "Remember",
+    "Goodbye",
+    "The Exit",
+    "Wake Up"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB",
+    "SIMKL"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0010",
+   "category": "Release",
+   "q": "On what date did the pilot premiere?",
+   "choices": [
+    "October 13, 2023",
+    "October 31, 2023",
+    "September 15, 2023",
+    "January 13, 2023"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0011",
+   "category": "Release",
+   "q": "On what date was \"The Mystery of Mildenhall Manor\" released?",
+   "choices": [
+    "October 4, 2024",
+    "October 31, 2024",
+    "September 6, 2024",
+    "November 1, 2024"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0012",
+   "category": "Release",
+   "q": "On what date was \"Fast Food Masquerade\" released?",
+   "choices": [
+    "December 13, 2024",
+    "November 15, 2024",
+    "December 27, 2024",
+    "January 10, 2025"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0013",
+   "category": "Release",
+   "q": "On what date was episode 5 released?",
+   "choices": [
+    "June 20, 2025",
+    "May 16, 2025",
+    "July 18, 2025",
+    "April 4, 2025"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0014",
+   "category": "Release",
+   "q": "On what date was \"They All Get Guns\" released?",
+   "choices": [
+    "August 15, 2025",
+    "July 25, 2025",
+    "September 19, 2025",
+    "October 10, 2025"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0015",
+   "category": "Release",
+   "q": "On what date was \"Beach Episode\" released?",
+   "choices": [
+    "December 12, 2025",
+    "August 29, 2025",
+    "November 14, 2025",
+    "January 9, 2026"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0016",
+   "category": "Release",
+   "q": "On what date was episode 8 released?",
+   "choices": [
+    "March 20, 2026",
+    "February 13, 2026",
+    "April 24, 2026",
+    "May 8, 2026"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB",
+    "EB"
+   ],
+   "spoiler": 8
+  },
+  {
+   "id": "tadc-0017",
+   "category": "Release",
+   "q": "On what date did the finale reach YouTube and Netflix?",
+   "choices": [
+    "June 19, 2026",
+    "June 4, 2026",
+    "May 22, 2026",
+    "July 3, 2026"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB",
+    "SIMKL"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0018",
+   "category": "Release",
+   "q": "What was the theatrical release combining episodes 8 and 9 called?",
+   "choices": [
+    "The Last Act",
+    "The Final Show",
+    "Curtain Call",
+    "The Grand Finale"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "CJ",
+    "WON"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0019",
+   "category": "Release",
+   "q": "Which two episodes were combined for The Last Act?",
+   "choices": [
+    "Episodes 8 and 9",
+    "Episodes 7 and 8",
+    "Episodes 6 and 7",
+    "Episodes 1 and 9"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "CJ",
+    "WON"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0020",
+   "category": "Release",
+   "q": "On what date did The Last Act open in theatres?",
+   "choices": [
+    "June 4, 2026",
+    "June 19, 2026",
+    "May 8, 2026",
+    "July 4, 2026"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "CJ"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0021",
+   "category": "Production",
+   "q": "Who created The Amazing Digital Circus?",
+   "choices": [
+    "Gooseworx",
+    "Vivienne Medrano",
+    "Liam Vickers",
+    "Dana Terrace"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "DEN"
+   ]
+  },
+  {
+   "id": "tadc-0022",
+   "category": "Production",
+   "q": "Which studio produces the show?",
+   "choices": [
+    "Glitch Productions",
+    "SpindleHorse",
+    "Studio Trigger",
+    "Frederator"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "DEN",
+    "BS"
+   ]
+  },
+  {
+   "id": "tadc-0023",
+   "category": "Production",
+   "q": "In which country is the producing studio based?",
+   "choices": [
+    "Australia",
+    "Canada",
+    "United Kingdom",
+    "New Zealand"
+   ],
+   "answer": 0,
+   "sources": [
+    "DEN",
+    "BS"
+   ]
+  },
+  {
+   "id": "tadc-0024",
+   "category": "Production",
+   "q": "On which platform did the series premiere?",
+   "choices": [
+    "YouTube",
+    "Netflix",
+    "Newgrounds",
+    "Adult Swim"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0025",
+   "category": "Production",
+   "q": "Which streaming service later added the series in October 2024?",
+   "choices": [
+    "Netflix",
+    "Hulu",
+    "Prime Video",
+    "Crunchyroll"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "SMG",
+    "WON"
+   ]
+  },
+  {
+   "id": "tadc-0026",
+   "category": "Production",
+   "q": "How many episodes does the main series have?",
+   "choices": [
+    "9",
+    "8",
+    "10",
+    "12"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "SIMKL",
+    "BS"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0027",
+   "category": "Characters",
+   "q": "Who is the newest human in the circus when the series begins?",
+   "choices": [
+    "Pomni",
+    "Gangle",
+    "Ragatha",
+    "Zooble"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0028",
+   "category": "Characters",
+   "q": "What kind of performer does Pomni's avatar resemble?",
+   "choices": [
+    "A jester",
+    "A mime",
+    "A ringmaster",
+    "An acrobat"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0029",
+   "category": "Characters",
+   "q": "Who is the ringmaster of the Digital Circus?",
+   "choices": [
+    "Caine",
+    "Bubble",
+    "Kinger",
+    "Kaufmo"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "TVDB"
+   ]
+  },
+  {
+   "id": "tadc-0030",
+   "category": "Characters",
+   "q": "What kind of being is Caine?",
+   "choices": [
+    "An artificial intelligence",
+    "A trapped human",
+    "A ghost",
+    "An alien"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0031",
+   "category": "Characters",
+   "q": "What makes up most of Caine's head?",
+   "choices": [
+    "A set of teeth",
+    "A giant eyeball",
+    "A television",
+    "A crystal ball"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT"
+   ]
+  },
+  {
+   "id": "tadc-0032",
+   "category": "Characters",
+   "q": "Caine was inspired by AM, an AI from a story by which author?",
+   "choices": [
+    "Harlan Ellison",
+    "Isaac Asimov",
+    "Philip K. Dick",
+    "Arthur C. Clarke"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT"
+   ]
+  },
+  {
+   "id": "tadc-0033",
+   "category": "Characters",
+   "q": "Which animal is Jax's avatar?",
+   "choices": [
+    "A rabbit",
+    "A cat",
+    "A fox",
+    "A frog"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0034",
+   "category": "Characters",
+   "q": "What colour is Jax?",
+   "choices": [
+    "Purple",
+    "Blue",
+    "Green",
+    "Orange"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0035",
+   "category": "Characters",
+   "q": "Which item of clothing does Jax wear?",
+   "choices": [
+    "Overalls",
+    "A tuxedo",
+    "A robe",
+    "A sweater"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0036",
+   "category": "Characters",
+   "q": "What is Ragatha's avatar?",
+   "choices": [
+    "A rag doll",
+    "A porcelain doll",
+    "A marionette",
+    "A nutcracker"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0037",
+   "category": "Characters",
+   "q": "What colour is Ragatha's hair?",
+   "choices": [
+    "Red",
+    "Blonde",
+    "Black",
+    "Blue"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "VAM"
+   ]
+  },
+  {
+   "id": "tadc-0038",
+   "category": "Characters",
+   "q": "What does Ragatha have in place of one of her eyes?",
+   "choices": [
+    "A button",
+    "A marble",
+    "A patch",
+    "A star"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "VAM"
+   ]
+  },
+  {
+   "id": "tadc-0039",
+   "category": "Characters",
+   "q": "What is Ragatha afraid of, which Jax exploits?",
+   "choices": [
+    "Centipedes",
+    "Spiders",
+    "Clowns",
+    "The dark"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0040",
+   "category": "Characters",
+   "q": "What is Gangle's body made of?",
+   "choices": [
+    "Ribbons",
+    "Balloons",
+    "Yarn",
+    "Paper"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0041",
+   "category": "Characters",
+   "q": "Gangle's face is which kind of object?",
+   "choices": [
+    "Comedy and tragedy masks",
+    "A pair of spectacles",
+    "A clock face",
+    "A compact mirror"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT"
+   ]
+  },
+  {
+   "id": "tadc-0042",
+   "category": "Characters",
+   "q": "Which chess piece is Kinger?",
+   "choices": [
+    "King",
+    "Rook",
+    "Bishop",
+    "Knight"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0043",
+   "category": "Characters",
+   "q": "Who has been trapped in the circus the longest among the living main cast?",
+   "choices": [
+    "Kinger",
+    "Ragatha",
+    "Jax",
+    "Zooble"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0044",
+   "category": "Characters",
+   "q": "Whose body is a set of interchangeable toy parts?",
+   "choices": [
+    "Zooble",
+    "Gangle",
+    "Jax",
+    "Bubble"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0045",
+   "category": "Characters",
+   "q": "Which pronouns are commonly used for Zooble?",
+   "choices": [
+    "They/them",
+    "He/him",
+    "She/her",
+    "It/its"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0046",
+   "category": "Characters",
+   "q": "What is Caine's sidekick Bubble?",
+   "choices": [
+    "A soap bubble with sharp teeth",
+    "A talking balloon animal",
+    "A floating eyeball",
+    "A gumball with legs"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0047",
+   "category": "Characters",
+   "q": "Which talking celestial body has a crush on Caine?",
+   "choices": [
+    "The Moon",
+    "The Sun",
+    "A comet",
+    "A star"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0048",
+   "category": "Characters",
+   "q": "Which abstracted character is tied to Kinger's past?",
+   "choices": [
+    "Queenie",
+    "Ribbit",
+    "Kaufmo",
+    "Scratch"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "CB"
+   ]
+  },
+  {
+   "id": "tadc-0049",
+   "category": "Characters",
+   "q": "What kind of performer was Kaufmo's avatar?",
+   "choices": [
+    "A clown",
+    "A magician",
+    "A strongman",
+    "A juggler"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "MS"
+   ]
+  },
+  {
+   "id": "tadc-0050",
+   "category": "Voice cast",
+   "q": "Who voices Pomni?",
+   "choices": [
+    "Lizzie Freeman",
+    "Amanda Hufford",
+    "Marissa Lenti",
+    "Ashley Nichols"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT"
+   ]
+  },
+  {
+   "id": "tadc-0051",
+   "category": "Voice cast",
+   "q": "Who voices Caine?",
+   "choices": [
+    "Alex Rochon",
+    "Sean Chiplock",
+    "Michael Kovach",
+    "Arin Hanson"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT"
+   ]
+  },
+  {
+   "id": "tadc-0052",
+   "category": "Voice cast",
+   "q": "Who voices Jax?",
+   "choices": [
+    "Michael Kovach",
+    "Alex Rochon",
+    "Sean Chiplock",
+    "Arin Hanson"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT"
+   ]
+  },
+  {
+   "id": "tadc-0053",
+   "category": "Voice cast",
+   "q": "Who voices Ragatha?",
+   "choices": [
+    "Amanda Hufford",
+    "Lizzie Freeman",
+    "Marissa Lenti",
+    "Skye Redden"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT"
+   ]
+  },
+  {
+   "id": "tadc-0054",
+   "category": "Voice cast",
+   "q": "Who voices Gangle?",
+   "choices": [
+    "Marissa Lenti",
+    "Amanda Hufford",
+    "Ashley Nichols",
+    "Elsie Lovelock"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT"
+   ]
+  },
+  {
+   "id": "tadc-0055",
+   "category": "Voice cast",
+   "q": "Who voices Kinger?",
+   "choices": [
+    "Sean Chiplock",
+    "Michael Kovach",
+    "Alex Rochon",
+    "Arin Hanson"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "FB"
+   ]
+  },
+  {
+   "id": "tadc-0056",
+   "category": "Voice cast",
+   "q": "Who voices Zooble?",
+   "choices": [
+    "Ashley Nichols",
+    "Lizzie Freeman",
+    "Marissa Lenti",
+    "Cassie Ewulu"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT"
+   ]
+  },
+  {
+   "id": "tadc-0057",
+   "category": "Voice cast",
+   "q": "Who voices Bubble?",
+   "choices": [
+    "Gooseworx",
+    "Alex Rochon",
+    "Sel",
+    "Arin Hanson"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "BS"
+   ]
+  },
+  {
+   "id": "tadc-0058",
+   "category": "Plot",
+   "q": "In the pilot, what does Pomni find that turns out to offer no escape?",
+   "choices": [
+    "An exit door",
+    "A ladder",
+    "A telephone",
+    "A train ticket"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVT",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0059",
+   "category": "Plot",
+   "q": "What was Pomni wearing on her head before arriving in the circus?",
+   "choices": [
+    "A headset",
+    "A helmet",
+    "A crown",
+    "A blindfold"
+   ],
+   "answer": 0,
+   "sources": [
+    "MS",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0060",
+   "category": "Plot",
+   "q": "Who gives Pomni her new name?",
+   "choices": [
+    "Caine",
+    "Ragatha",
+    "Jax",
+    "Kinger"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0061",
+   "category": "Plot",
+   "q": "What is the name of the creatures the group must deal with in the pilot?",
+   "choices": [
+    "Gloinks",
+    "Gummies",
+    "Glitches",
+    "Gizmos"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "MS",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0062",
+   "category": "Plot",
+   "q": "What do the Gloinks do that makes them a nuisance?",
+   "choices": [
+    "Steal things",
+    "Paint the walls",
+    "Sing loudly",
+    "Breathe fire"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0063",
+   "category": "Plot",
+   "q": "Who do the Gloinks capture in the pilot?",
+   "choices": [
+    "Zooble",
+    "Gangle",
+    "Pomni",
+    "Ragatha"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0064",
+   "category": "Plot",
+   "q": "Who has turned into an abstracted monster by the pilot?",
+   "choices": [
+    "Kaufmo",
+    "Queenie",
+    "Kinger",
+    "Ribbit"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "MS",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0065",
+   "category": "Plot",
+   "q": "Which character glitches after being attacked by abstracted Kaufmo?",
+   "choices": [
+    "Ragatha",
+    "Jax",
+    "Gangle",
+    "Kinger"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0066",
+   "category": "Plot",
+   "q": "Who sends Kinger down into the Gloinks' nest?",
+   "choices": [
+    "Jax",
+    "Zooble",
+    "Caine",
+    "Bubble"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0067",
+   "category": "Plot",
+   "q": "Which character clashes with the Gloink Queen?",
+   "choices": [
+    "Kaufmo",
+    "Caine",
+    "Bubble",
+    "Ragatha"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "MS",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0068",
+   "category": "Plot",
+   "q": "Where does Pomni end up after going through the fake exit?",
+   "choices": [
+    "The Void",
+    "The Cellar",
+    "The Moon",
+    "A candy kingdom"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0069",
+   "category": "Plot",
+   "q": "Who retrieves Pomni from The Void?",
+   "choices": [
+    "Caine",
+    "Ragatha",
+    "Jax",
+    "Kinger"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "SMG"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0070",
+   "category": "Lore",
+   "q": "What word describes a human who has lost their mind and become a monster?",
+   "choices": [
+    "Abstracted",
+    "Deleted",
+    "Corrupted",
+    "Rebooted"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "SMG"
+   ]
+  },
+  {
+   "id": "tadc-0071",
+   "category": "Lore",
+   "q": "Where are abstracted characters like Kaufmo locked away?",
+   "choices": [
+    "The Cellar",
+    "The Attic",
+    "The Void",
+    "The Tent"
+   ],
+   "answer": 0,
+   "sources": [
+    "TVT",
+    "MS"
+   ],
+   "spoiler": 1
+  },
+  {
+   "id": "tadc-0072",
+   "category": "Plot",
+   "q": "In episode 2, Pomni helps what sort of character through an identity crisis?",
+   "choices": [
+    "A bandit",
+    "A king",
+    "A chef",
+    "A lifeguard"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ],
+   "spoiler": 2
+  },
+  {
+   "id": "tadc-0073",
+   "category": "Plot",
+   "q": "Who is paired with Pomni in \"The Mystery of Mildenhall Manor\"?",
+   "choices": [
+    "Kinger",
+    "Jax",
+    "Gangle",
+    "Zooble"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ],
+   "spoiler": 3
+  },
+  {
+   "id": "tadc-0074",
+   "category": "Plot",
+   "q": "What kind of business is the setting of episode 4?",
+   "choices": [
+    "A fast-food restaurant",
+    "A supermarket",
+    "A hotel",
+    "A bank"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ],
+   "spoiler": 4
+  },
+  {
+   "id": "tadc-0075",
+   "category": "Plot",
+   "q": "Which character does Pomni grow closer to in episode 5?",
+   "choices": [
+    "Jax",
+    "Gangle",
+    "Zooble",
+    "Caine"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ],
+   "spoiler": 5
+  },
+  {
+   "id": "tadc-0076",
+   "category": "Plot",
+   "q": "What do the characters fight with in episode 6?",
+   "choices": [
+    "Guns",
+    "Swords",
+    "Pies",
+    "Magic wands"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB"
+   ],
+   "spoiler": 6
+  },
+  {
+   "id": "tadc-0077",
+   "category": "Plot",
+   "q": "Who deletes Caine in episode 8?",
+   "choices": [
+    "Kinger",
+    "Pomni",
+    "Zooble",
+    "Ragatha"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 8
+  },
+  {
+   "id": "tadc-0078",
+   "category": "Plot",
+   "q": "What do the trapped characters turn out to be?",
+   "choices": [
+    "Copies made from real people's minds",
+    "Characters Caine invented",
+    "People asleep in a lab",
+    "Ghosts of former players"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0079",
+   "category": "Plot",
+   "q": "Which main character abstracts in the finale?",
+   "choices": [
+    "Jax",
+    "Ragatha",
+    "Gangle",
+    "Zooble"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0080",
+   "category": "Plot",
+   "q": "Whose mind does Pomni enter in the finale?",
+   "choices": [
+    "Jax's",
+    "Caine's",
+    "Kinger's",
+    "Ragatha's"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0081",
+   "category": "Plot",
+   "q": "Which character abstracted after Jax cut off their friendship?",
+   "choices": [
+    "Ribbit",
+    "Queenie",
+    "Kaufmo",
+    "Scratch"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0082",
+   "category": "Plot",
+   "q": "What does Caine give the group at the end?",
+   "choices": [
+    "Control of the circus",
+    "A working exit",
+    "Their old bodies",
+    "A deletion button"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0083",
+   "category": "Real identities",
+   "q": "What is Pomni's real-world name?",
+   "choices": [
+    "Abigail Brooks",
+    "Suzie Ackerman",
+    "Destiny Best",
+    "Riley Brooks"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0084",
+   "category": "Real identities",
+   "q": "What is Ragatha's real-world name?",
+   "choices": [
+    "Suzie Ackerman",
+    "Abigail Brooks",
+    "Destiny Best",
+    "Zoe Ackerman"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0085",
+   "category": "Real identities",
+   "q": "What is Zooble's real-world first name?",
+   "choices": [
+    "Riley",
+    "Grant",
+    "Abigail",
+    "Suzie"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0086",
+   "category": "Real identities",
+   "q": "What is Gangle's real-world first name?",
+   "choices": [
+    "Zoe (Zoey)",
+    "Riley",
+    "Destiny",
+    "Abigail"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0087",
+   "category": "Real identities",
+   "q": "What is Kinger's real-world first name?",
+   "choices": [
+    "Grant",
+    "Leroy",
+    "Riley",
+    "Scratch"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0088",
+   "category": "Real identities",
+   "q": "What is Jax's real-world first name?",
+   "choices": [
+    "Leroy (Leeroy)",
+    "Grant",
+    "Riley",
+    "Kaufman"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "RG"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0089",
+   "category": "Sideshow",
+   "q": "What is the name of the 2026 spin-off miniseries?",
+   "choices": [
+    "Sideshow",
+    "Encore",
+    "Big Top Tales",
+    "Intermission"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB",
+    "BS"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0090",
+   "category": "Sideshow",
+   "q": "On what date did Sideshow premiere?",
+   "choices": [
+    "December 11, 2026",
+    "October 31, 2026",
+    "November 13, 2026",
+    "December 25, 2026"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB",
+    "BS"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0091",
+   "category": "Sideshow",
+   "q": "What is the title of Sideshow's first episode?",
+   "choices": [
+    "The Train One",
+    "The Western One",
+    "The Hat One",
+    "The Hero One"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVDB",
+    "FB"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0092",
+   "category": "Sideshow",
+   "q": "How many episodes is Sideshow planned to have?",
+   "choices": [
+    "7",
+    "5",
+    "9",
+    "12"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "BS",
+    "FB"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0093",
+   "category": "Sideshow",
+   "q": "Who writes and directs Sideshow?",
+   "choices": [
+    "Sel",
+    "Gooseworx",
+    "Kevin Temmer",
+    "David Fonti"
+   ],
+   "answer": 0,
+   "sources": [
+    "BS",
+    "FB"
+   ],
+   "spoiler": 9
+  },
+  {
+   "id": "tadc-0094",
+   "category": "Plot",
+   "q": "Where are Kinger and Pomni dragged during \"The Mystery of Mildenhall Manor\"?",
+   "choices": [
+    "Hell",
+    "The Void",
+    "The Cellar",
+    "The Digital Lake"
+   ],
+   "answer": 0,
+   "sources": [
+    "TR3",
+    "WP"
+   ],
+   "spoiler": 3,
+   "basis": "episode-text"
+  },
+  {
+   "id": "tadc-0095",
+   "category": "Plot",
+   "q": "While Kinger and Pomni are in the manor, what does Caine put Zooble through?",
+   "choices": [
+    "Therapy",
+    "A cooking lesson",
+    "A court trial",
+    "A talent show"
+   ],
+   "answer": 0,
+   "sources": [
+    "TR3",
+    "WP"
+   ],
+   "spoiler": 3,
+   "basis": "episode-text"
+  },
+  {
+   "id": "tadc-0096",
+   "category": "Plot",
+   "q": "What kind of place is Mildenhall Manor?",
+   "choices": [
+    "A haunted mansion",
+    "A submarine",
+    "A space station",
+    "A medieval market"
+   ],
+   "answer": 0,
+   "sources": [
+    "TR3",
+    "TVDB"
+   ],
+   "spoiler": 3,
+   "basis": "episode-text"
+  },
+  {
+   "id": "tadc-0097",
+   "category": "Plot",
+   "q": "In the pilot, what name is rejected before \"Pomni\" is chosen?",
+   "choices": [
+    "XDDCC",
+    "QWERTY",
+    "NULL",
+    "BOZO"
+   ],
+   "answer": 0,
+   "sources": [
+    "WQ",
+    "TVT"
+   ],
+   "spoiler": 1,
+   "basis": "episode-text"
+  },
+  {
+   "id": "tadc-0098",
+   "category": "Plot",
+   "q": "What happens when Pomni tries to swear in the circus?",
+   "choices": [
+    "She is censored",
+    "She glitches apart",
+    "She is sent to the Cellar",
+    "Bubble eats her"
+   ],
+   "answer": 0,
+   "sources": [
+    "WQ",
+    "SMG"
+   ],
+   "spoiler": 1,
+   "basis": "episode-text"
+  },
+  {
+   "id": "tadc-0099",
+   "category": "Plot",
+   "q": "What is the name of the candy kingdom in episode 2?",
+   "choices": [
+    "Candy Canyon Kingdom",
+    "Gumdrop Gulch",
+    "Lollipop Lagoon",
+    "Sugarplum Summit"
+   ],
+   "answer": 0,
+   "sources": [
+    "EPQ2",
+    "TVM"
+   ],
+   "spoiler": 2,
+   "basis": "episode-text"
+  },
+  {
+   "id": "tadc-0100",
+   "category": "Plot",
+   "q": "What valuable resource is stolen from the candy kingdom?",
+   "choices": [
+    "Maple syrup",
+    "Chocolate",
+    "Honey",
+    "Rock candy"
+   ],
+   "answer": 0,
+   "sources": [
+    "EPQ2",
+    "TVM"
+   ],
+   "spoiler": 2,
+   "basis": "episode-text"
+  },
+  {
+   "id": "tadc-0101",
+   "category": "Plot",
+   "q": "What is the name of the bandit Pomni befriends in episode 2?",
+   "choices": [
+    "Gummigoo",
+    "Gloink",
+    "Loolilalu",
+    "Abel"
+   ],
+   "answer": 0,
+   "sources": [
+    "WP",
+    "TVTA"
+   ],
+   "spoiler": 2
+  },
+  {
+   "id": "tadc-0102",
+   "category": "Plot",
+   "q": "What is the name of the restaurant chain in episode 4?",
+   "choices": [
+    "Spudsy's",
+    "Burger Barn",
+    "Fryborg's",
+    "Tater Town"
+   ],
+   "answer": 0,
+   "sources": [
+    "EPQ4",
+    "TVDB"
+   ],
+   "spoiler": 4,
+   "basis": "episode-text"
+  },
+  {
+   "id": "tadc-0103",
+   "category": "Plot",
+   "q": "What job does Gangle take on at the restaurant?",
+   "choices": [
+    "Shift manager",
+    "Fry cook",
+    "Drive-thru clerk",
+    "Mascot"
+   ],
+   "answer": 0,
+   "sources": [
+    "EPQ4",
+    "WP"
+   ],
+   "spoiler": 4,
+   "basis": "episode-text"
+  },
+  {
+   "id": "tadc-0104",
+   "category": "Plot",
+   "q": "Where do the lightning-round adventures in episode 5 come from?",
+   "choices": [
+    "The suggestion box",
+    "A roulette wheel",
+    "Bubble's diary",
+    "A fortune cookie"
+   ],
+   "answer": 0,
+   "sources": [
+    "TR5",
+    "TVDB"
+   ],
+   "spoiler": 5,
+   "basis": "episode-text"
+  },
+  {
+   "id": "tadc-0105",
+   "category": "Plot",
+   "q": "How many lives does each player get in the gun battle?",
+   "choices": [
+    "Three",
+    "One",
+    "Five",
+    "Nine"
+   ],
+   "answer": 0,
+   "sources": [
+    "TR6",
+    "TVTR"
+   ],
+   "spoiler": 6,
+   "basis": "episode-text"
+  },
+  {
+   "id": "tadc-0106",
+   "category": "Plot",
+   "q": "What is the name of the character who offers an escape in episode 7?",
+   "choices": [
+    "Abel",
+    "Martha",
+    "Gummigoo",
+    "Scratch"
+   ],
+   "answer": 0,
+   "sources": [
+    "TR7",
+    "WP"
+   ],
+   "spoiler": 7,
+   "basis": "episode-text"
+  }
+ ]
+}

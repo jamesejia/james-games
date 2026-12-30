@@ -1,0 +1,108 @@
+# episode_spoiler|category|question|answer|wrong1;wrong2;wrong3|source ids
+0|Episodes|What is the title of episode 1?|Pilot|The Big Top;Welcome to the Circus;Pomni's Arrival|WP,TVDB
+0|Episodes|What is the title of episode 2?|Candy Carrier Chaos!|Syrup Bandit Showdown!;Sweet Tooth Heist!;Gumdrop Getaway!|WP,TVDB
+0|Episodes|What is the title of episode 3?|The Mystery of Mildenhall Manor|The Haunting of Hollow House;The Secret of Spudsy's;The Curse of the Cellar|WP,TVDB
+0|Episodes|What is the title of episode 4?|Fast Food Masquerade|Burger Bedlam;Drive-Thru Disaster;Service With a Smile|WP,TVDB
+0|Episodes|What is the title of episode 5?|Untitled|Lightning Round;The Suggestion Box;Odds and Ends|WP,TVDB
+0|Episodes|What is the title of episode 6?|They All Get Guns|Battle Royale;Lock and Load;The Award Show|WP,TVDB
+0|Episodes|What is the title of episode 7?|Beach Episode|Sun, Sand and Circus;Shore Leave;The Great Escape|WP,TVDB
+8|Episodes|What is the title of episode 8?|hjsakldfhl|qwertyuiop;asdfghjkl;zxcvbnm|WP,TVDB
+9|Episodes|What is the title of episode 9, the finale?|Remember|Goodbye;The Exit;Wake Up|WP,TVDB,SIMKL
+0|Release|On what date did the pilot premiere?|October 13, 2023|October 31, 2023;September 15, 2023;January 13, 2023|WP,TVDB
+0|Release|On what date was "The Mystery of Mildenhall Manor" released?|October 4, 2024|October 31, 2024;September 6, 2024;November 1, 2024|WP,TVDB
+0|Release|On what date was "Fast Food Masquerade" released?|December 13, 2024|November 15, 2024;December 27, 2024;January 10, 2025|WP,TVDB
+0|Release|On what date was episode 5 released?|June 20, 2025|May 16, 2025;July 18, 2025;April 4, 2025|WP,TVDB
+0|Release|On what date was "They All Get Guns" released?|August 15, 2025|July 25, 2025;September 19, 2025;October 10, 2025|WP,TVDB
+0|Release|On what date was "Beach Episode" released?|December 12, 2025|August 29, 2025;November 14, 2025;January 9, 2026|WP,TVDB
+8|Release|On what date was episode 8 released?|March 20, 2026|February 13, 2026;April 24, 2026;May 8, 2026|WP,TVDB,EB
+9|Release|On what date did the finale reach YouTube and Netflix?|June 19, 2026|June 4, 2026;May 22, 2026;July 3, 2026|WP,TVDB,SIMKL
+9|Release|What was the theatrical release combining episodes 8 and 9 called?|The Last Act|The Final Show;Curtain Call;The Grand Finale|WP,CJ,WON
+9|Release|Which two episodes were combined for The Last Act?|Episodes 8 and 9|Episodes 7 and 8;Episodes 6 and 7;Episodes 1 and 9|WP,CJ,WON
+9|Release|On what date did The Last Act open in theatres?|June 4, 2026|June 19, 2026;May 8, 2026;July 4, 2026|WP,CJ
+0|Production|Who created The Amazing Digital Circus?|Gooseworx|Vivienne Medrano;Liam Vickers;Dana Terrace|WP,DEN
+0|Production|Which studio produces the show?|Glitch Productions|SpindleHorse;Studio Trigger;Frederator|WP,DEN,BS
+0|Production|In which country is the producing studio based?|Australia|Canada;United Kingdom;New Zealand|DEN,BS
+0|Production|On which platform did the series premiere?|YouTube|Netflix;Newgrounds;Adult Swim|WP,TVDB
+0|Production|Which streaming service later added the series in October 2024?|Netflix|Hulu;Prime Video;Crunchyroll|WP,SMG,WON
+9|Production|How many episodes does the main series have?|9|8;10;12|WP,SIMKL,BS
+0|Characters|Who is the newest human in the circus when the series begins?|Pomni|Gangle;Ragatha;Zooble|WP,MS
+0|Characters|What kind of performer does Pomni's avatar resemble?|A jester|A mime;A ringmaster;An acrobat|WP,TVT,MS
+0|Characters|Who is the ringmaster of the Digital Circus?|Caine|Bubble;Kinger;Kaufmo|WP,TVT,TVDB
+0|Characters|What kind of being is Caine?|An artificial intelligence|A trapped human;A ghost;An alien|WP,MS
+0|Characters|What makes up most of Caine's head?|A set of teeth|A giant eyeball;A television;A crystal ball|WP,TVT
+0|Characters|Caine was inspired by AM, an AI from a story by which author?|Harlan Ellison|Isaac Asimov;Philip K. Dick;Arthur C. Clarke|WP,TVT
+0|Characters|Which animal is Jax's avatar?|A rabbit|A cat;A fox;A frog|WP,TVT,MS
+0|Characters|What colour is Jax?|Purple|Blue;Green;Orange|WP,TVT,MS
+0|Characters|Which item of clothing does Jax wear?|Overalls|A tuxedo;A robe;A sweater|WP,TVT,MS
+0|Characters|What is Ragatha's avatar?|A rag doll|A porcelain doll;A marionette;A nutcracker|WP,TVT,MS
+0|Characters|What colour is Ragatha's hair?|Red|Blonde;Black;Blue|TVT,VAM
+0|Characters|What does Ragatha have in place of one of her eyes?|A button|A marble;A patch;A star|TVT,VAM
+0|Characters|What is Ragatha afraid of, which Jax exploits?|Centipedes|Spiders;Clowns;The dark|TVT,MS
+0|Characters|What is Gangle's body made of?|Ribbons|Balloons;Yarn;Paper|WP,TVT,MS
+0|Characters|Gangle's face is which kind of object?|Comedy and tragedy masks|A pair of spectacles;A clock face;A compact mirror|WP,TVT
+0|Characters|Which chess piece is Kinger?|King|Rook;Bishop;Knight|WP,TVT,MS
+0|Characters|Who has been trapped in the circus the longest among the living main cast?|Kinger|Ragatha;Jax;Zooble|WP,MS
+0|Characters|Whose body is a set of interchangeable toy parts?|Zooble|Gangle;Jax;Bubble|WP,TVT,MS
+0|Characters|Which pronouns are commonly used for Zooble?|They/them|He/him;She/her;It/its|TVT,MS
+0|Characters|What is Caine's sidekick Bubble?|A soap bubble with sharp teeth|A talking balloon animal;A floating eyeball;A gumball with legs|WP,TVT,MS
+0|Characters|Which talking celestial body has a crush on Caine?|The Moon|The Sun;A comet;A star|TVT,MS
+0|Characters|Which abstracted character is tied to Kinger's past?|Queenie|Ribbit;Kaufmo;Scratch|TVT,CB
+0|Characters|What kind of performer was Kaufmo's avatar?|A clown|A magician;A strongman;A juggler|TVT,MS
+0|Voice cast|Who voices Pomni?|Lizzie Freeman|Amanda Hufford;Marissa Lenti;Ashley Nichols|WP,TVT
+0|Voice cast|Who voices Caine?|Alex Rochon|Sean Chiplock;Michael Kovach;Arin Hanson|WP,TVT
+0|Voice cast|Who voices Jax?|Michael Kovach|Alex Rochon;Sean Chiplock;Arin Hanson|WP,TVT
+0|Voice cast|Who voices Ragatha?|Amanda Hufford|Lizzie Freeman;Marissa Lenti;Skye Redden|WP,TVT
+0|Voice cast|Who voices Gangle?|Marissa Lenti|Amanda Hufford;Ashley Nichols;Elsie Lovelock|WP,TVT
+0|Voice cast|Who voices Kinger?|Sean Chiplock|Michael Kovach;Alex Rochon;Arin Hanson|WP,TVT,FB
+0|Voice cast|Who voices Zooble?|Ashley Nichols|Lizzie Freeman;Marissa Lenti;Cassie Ewulu|WP,TVT
+0|Voice cast|Who voices Bubble?|Gooseworx|Alex Rochon;Sel;Arin Hanson|WP,TVT,BS
+1|Plot|In the pilot, what does Pomni find that turns out to offer no escape?|An exit door|A ladder;A telephone;A train ticket|WP,TVT,SMG
+1|Plot|What was Pomni wearing on her head before arriving in the circus?|A headset|A helmet;A crown;A blindfold|MS,SMG
+1|Plot|Who gives Pomni her new name?|Caine|Ragatha;Jax;Kinger|TVT,SMG
+1|Plot|What is the name of the creatures the group must deal with in the pilot?|Gloinks|Gummies;Glitches;Gizmos|TVT,MS,SMG
+1|Plot|What do the Gloinks do that makes them a nuisance?|Steal things|Paint the walls;Sing loudly;Breathe fire|TVT,SMG
+1|Plot|Who do the Gloinks capture in the pilot?|Zooble|Gangle;Pomni;Ragatha|TVT,SMG
+1|Plot|Who has turned into an abstracted monster by the pilot?|Kaufmo|Queenie;Kinger;Ribbit|TVT,MS,SMG
+1|Plot|Which character glitches after being attacked by abstracted Kaufmo?|Ragatha|Jax;Gangle;Kinger|TVT,SMG
+1|Plot|Who sends Kinger down into the Gloinks' nest?|Jax|Zooble;Caine;Bubble|TVT,SMG
+1|Plot|Which character clashes with the Gloink Queen?|Kaufmo|Caine;Bubble;Ragatha|TVT,MS,SMG
+1|Plot|Where does Pomni end up after going through the fake exit?|The Void|The Cellar;The Moon;A candy kingdom|TVT,SMG
+1|Plot|Who retrieves Pomni from The Void?|Caine|Ragatha;Jax;Kinger|TVT,SMG
+0|Lore|What word describes a human who has lost their mind and become a monster?|Abstracted|Deleted;Corrupted;Rebooted|TVT,SMG
+1|Lore|Where are abstracted characters like Kaufmo locked away?|The Cellar|The Attic;The Void;The Tent|TVT,MS
+2|Plot|In episode 2, Pomni helps what sort of character through an identity crisis?|A bandit|A king;A chef;A lifeguard|WP,TVDB
+3|Plot|Who is paired with Pomni in "The Mystery of Mildenhall Manor"?|Kinger|Jax;Gangle;Zooble|WP,TVDB
+4|Plot|What kind of business is the setting of episode 4?|A fast-food restaurant|A supermarket;A hotel;A bank|WP,TVDB
+5|Plot|Which character does Pomni grow closer to in episode 5?|Jax|Gangle;Zooble;Caine|WP,TVDB
+6|Plot|What do the characters fight with in episode 6?|Guns|Swords;Pies;Magic wands|WP,TVDB
+8|Plot|Who deletes Caine in episode 8?|Kinger|Pomni;Zooble;Ragatha|WP,RG
+9|Plot|What do the trapped characters turn out to be?|Copies made from real people's minds|Characters Caine invented;People asleep in a lab;Ghosts of former players|WP,RG
+9|Plot|Which main character abstracts in the finale?|Jax|Ragatha;Gangle;Zooble|WP,RG
+9|Plot|Whose mind does Pomni enter in the finale?|Jax's|Caine's;Kinger's;Ragatha's|WP,RG
+9|Plot|Which character abstracted after Jax cut off their friendship?|Ribbit|Queenie;Kaufmo;Scratch|WP,RG
+9|Plot|What does Caine give the group at the end?|Control of the circus|A working exit;Their old bodies;A deletion button|WP,RG
+9|Real identities|What is Pomni's real-world name?|Abigail Brooks|Suzie Ackerman;Destiny Best;Riley Brooks|WP,RG
+9|Real identities|What is Ragatha's real-world name?|Suzie Ackerman|Abigail Brooks;Destiny Best;Zoe Ackerman|WP,RG
+9|Real identities|What is Zooble's real-world first name?|Riley|Grant;Abigail;Suzie|WP,RG
+9|Real identities|What is Gangle's real-world first name?|Zoe (Zoey)|Riley;Destiny;Abigail|WP,RG
+9|Real identities|What is Kinger's real-world first name?|Grant|Leroy;Riley;Scratch|WP,RG
+9|Real identities|What is Jax's real-world first name?|Leroy (Leeroy)|Grant;Riley;Kaufman|WP,RG
+9|Sideshow|What is the name of the 2026 spin-off miniseries?|Sideshow|Encore;Big Top Tales;Intermission|WP,TVDB,BS
+9|Sideshow|On what date did Sideshow premiere?|December 11, 2026|October 31, 2026;November 13, 2026;December 25, 2026|WP,TVDB,BS
+9|Sideshow|What is the title of Sideshow's first episode?|The Train One|The Western One;The Hat One;The Hero One|WP,TVDB,FB
+9|Sideshow|How many episodes is Sideshow planned to have?|7|5;9;12|WP,BS,FB
+9|Sideshow|Who writes and directs Sideshow?|Sel|Gooseworx;Kevin Temmer;David Fonti|BS,FB
+# Added 2026-12-30: episode text (fan transcript or quoted dialogue) plus one secondary source
+3|Plot|Where are Kinger and Pomni dragged during "The Mystery of Mildenhall Manor"?|Hell|The Void;The Cellar;The Digital Lake|TR3,WP
+3|Plot|While Kinger and Pomni are in the manor, what does Caine put Zooble through?|Therapy|A cooking lesson;A court trial;A talent show|TR3,WP
+3|Plot|What kind of place is Mildenhall Manor?|A haunted mansion|A submarine;A space station;A medieval market|TR3,TVDB
+1|Plot|In the pilot, what name is rejected before "Pomni" is chosen?|XDDCC|QWERTY;NULL;BOZO|WQ,TVT
+1|Plot|What happens when Pomni tries to swear in the circus?|She is censored|She glitches apart;She is sent to the Cellar;Bubble eats her|WQ,SMG
+2|Plot|What is the name of the candy kingdom in episode 2?|Candy Canyon Kingdom|Gumdrop Gulch;Lollipop Lagoon;Sugarplum Summit|EPQ2,TVM
+2|Plot|What valuable resource is stolen from the candy kingdom?|Maple syrup|Chocolate;Honey;Rock candy|EPQ2,TVM
+2|Plot|What is the name of the bandit Pomni befriends in episode 2?|Gummigoo|Gloink;Loolilalu;Abel|WP,TVTA
+4|Plot|What is the name of the restaurant chain in episode 4?|Spudsy's|Burger Barn;Fryborg's;Tater Town|EPQ4,TVDB
+4|Plot|What job does Gangle take on at the restaurant?|Shift manager|Fry cook;Drive-thru clerk;Mascot|EPQ4,WP
+5|Plot|Where do the lightning-round adventures in episode 5 come from?|The suggestion box|A roulette wheel;Bubble's diary;A fortune cookie|TR5,TVDB
+6|Plot|How many lives does each player get in the gun battle?|Three|One;Five;Nine|TR6,TVTR
+7|Plot|What is the name of the character who offers an escape in episode 7?|Abel|Martha;Gummigoo;Scratch|TR7,WP
