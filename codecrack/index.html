@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CodeCrack</title>
+<meta name="claude:search" content="CodeCrack is a code-breaking game like Mastermind. You guess a hidden four-peg code made from six colors within ten tries. Each guess shows how many pegs are exactly right and how many are the right color in the wrong spot.">
+<style>
+:root{--bg:#f3f1ec;--card:#fff;--ink:#1d1f27;--muted:#6b6e7a;--line:#dcd8cf;--hole:#e7e3da}
+@media (prefers-color-scheme:dark){:root{--bg:#14161c;--card:#1e212a;--ink:#eef0f5;--muted:#9a9eac;--line:#31343f;--hole:#2c2f3a}}
+:root[data-theme=dark]{--bg:#14161c;--card:#1e212a;--ink:#eef0f5;--muted:#9a9eac;--line:#31343f;--hole:#2c2f3a}
+:root[data-theme=light]{--bg:#f3f1ec;--card:#fff;--ink:#1d1f27;--muted:#6b6e7a;--line:#dcd8cf;--hole:#e7e3da}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,sans-serif;padding:16px;max-width:440px;margin:auto}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button:disabled{opacity:.4;cursor:default}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+h1{font-size:1.6rem;letter-spacing:-.02em}
+.ghost{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 12px}
+.help{color:var(--muted);font-size:.875rem;margin:6px 0 12px}
+</style>
+<header><h1>CodeCrack</h1><button class="ghost" id="new">New game</button></header>
+<p class="help">Crack the 4-color code in 10 tries. Colors can repeat. <b>Exact</b> = right color, right spot. <b>Color</b> = right color, wrong spot.</p>
+
+<style>
+#board{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 10px}
+.row{display:grid;grid-template-columns:1.5rem repeat(4,1fr) 3.3rem 3.3rem;gap:6px;align-items:center;justify-items:center;padding:4px 0}
+.row.head{font-size:.7rem;text-transform:uppercase;color:var(--muted);letter-spacing:.05em}
+.num{color:var(--muted);font-size:.8rem}
+.peg{width:36px;height:36px;border-radius:50%;background:var(--hole);border:2px solid transparent;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.peg.c1{background:#d93636;color:#fff}.peg.c2{background:#f28a1a;color:#111}.peg.c3{background:#f5d01f;color:#111}
+.peg.c4{background:#23964a;color:#fff}.peg.c5{background:#2767d6;color:#fff}.peg.c6{background:#8b45c4;color:#fff}
+.row.active .peg{border:2px dashed var(--muted)}
+.row.active .peg.sel{border:3px solid var(--ink)}
+.score{font-weight:700;font-size:1.15rem;font-variant-numeric:tabular-nums}
+</style>
+<div id="board"></div>
+
+<style>
+#dock{position:sticky;bottom:0;background:var(--bg);padding:10px 0 4px}
+#msg{text-align:center;min-height:1.4em;font-weight:600;margin-bottom:8px}
+#answer{display:flex;justify-content:center;gap:8px;margin-bottom:8px}
+#answer:empty{display:none}
+#palette{display:grid;grid-template-columns:repeat(6,1fr);justify-items:center;margin-bottom:10px}
+#palette .peg{width:46px;height:46px}
+.actions{display:grid;grid-template-columns:1fr 2fr;gap:8px}
+#submit{background:var(--ink);color:var(--bg);border:0;border-radius:8px;padding:11px;font-weight:700}
+</style>
+<div id="dock">
+<div id="msg" role="status"></div>
+<div id="answer"></div>
+<div id="palette"></div>
+<div class="actions"><button class="ghost" id="del">Delete</button><button id="submit">Check guess</button></div>
+</div>
+
+<script>
+const LEN=4,TRIES=10,NAMES=['Red','Orange','Yellow','Green','Blue','Purple'];
+let s;
+const $=id=>document.getElementById(id);
+function score(code,guess){
+  let exact=0,total=0;
+  for(let i=0;i<LEN;i++) if(code[i]===guess[i]) exact++;
+  for(let c=1;c<=6;c++) total+=Math.min(code.filter(x=>x===c).length,guess.filter(x=>x===c).length);
+  return [exact,total-exact];
+}
+function fresh(){return {code:Array.from({length:LEN},()=>1+Math.floor(Math.random()*6)),rows:[],cur:[0,0,0,0],sel:0}}
+const won=()=>s.rows.length>0&&s.rows[s.rows.length-1].r[0]===LEN;
+const over=()=>won()||s.rows.length>=TRIES;
+function peg(c,tag='span'){
+  const e=document.createElement(tag);e.className='peg'+(c?' c'+c:'');
+  if(c){e.textContent=NAMES[c-1][0];e.title=NAMES[c-1]}
+  if(tag==='button'){e.type='button';e.setAttribute('aria-label',c?NAMES[c-1]:'Empty')}
+  return e;
+}
+function cell(text,cls){const e=document.createElement('span');e.className=cls||'';e.textContent=text;return e}
+function render(){
+  const b=$('board');b.textContent='';
+  const h=cell('','row head');['#','','','','','Exact','Color'].forEach(t=>h.append(cell(t)));b.append(h);
+  for(let i=0;i<TRIES;i++){
+    const done=s.rows[i],active=!over()&&i===s.rows.length;
+    const row=cell('','row'+(active?' active':''));row.append(cell(i+1,'num'));
+    for(let p=0;p<LEN;p++){
+      const c=done?done.g[p]:active?s.cur[p]:0;
+      const e=peg(c,active?'button':'span');
+      if(active){if(p===s.sel)e.classList.add('sel');e.setAttribute('aria-label','Spot '+(p+1)+': '+(c?NAMES[c-1]:'empty'));
+        e.onclick=()=>{s.sel=p;render()}}
+      row.append(e);
+    }
+    row.append(cell(done?done.r[0]:'','score'),cell(done?done.r[1]:'','score'));
+    b.append(row);
+  }
+  const a=$('answer');a.textContent='';
+  if(over()) s.code.forEach(c=>a.append(peg(c)));
+  const n=s.rows.length;
+  $('msg').textContent=won()?`Cracked it in ${n} ${n===1?'try':'tries'}!`:over()?'Out of tries. The code was:':`Try ${n+1} of ${TRIES}`;
+  $('palette').hidden=over();
+  $('palette').style.display=over()?'none':'';
+  $('del').disabled=over();
+  $('submit').disabled=over()||s.cur.includes(0);
+}
+function place(c){
+  if(over())return;
+  s.cur[s.sel]=c;
+  for(let k=1;k<LEN;k++){const j=(s.sel+k)%LEN;if(!s.cur[j]){s.sel=j;break}}
+  render();
+}
+function del(){
+  if(over())return;
+  if(!s.cur[s.sel]) for(let j=LEN-1;j>=0;j--) if(s.cur[j]){s.sel=j;break}
+  s.cur[s.sel]=0;render();
+}
+function submit(){
+  if(over()||s.cur.includes(0))return;
+  s.rows.push({g:[...s.cur],r:score(s.code,s.cur)});
+  s.cur=[0,0,0,0];s.sel=0;render();
+}
+NAMES.forEach((n,i)=>{const e=peg(i+1,'button');e.onclick=()=>place(i+1);$('palette').append(e)});
+$('del').onclick=del;$('submit').onclick=submit;
+let armed;
+$('new').onclick=()=>{
+  if(!over()&&s.rows.length&&!armed){$('new').textContent='Tap to restart';armed=setTimeout(()=>{armed=0;$('new').textContent='New game'},2500);return}
+  clearTimeout(armed);armed=0;$('new').textContent='New game';s=fresh();render();
+};
+addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.key>='1'&&e.key<='6'&&e.key.length===1)place(+e.key);
+  else if(e.key==='Backspace')del();
+  else if(e.key==='Enter'&&e.target.tagName!=='BUTTON')submit();
+});
+function start(d){s=d&&d.code?d:fresh();render()}
+window.claude?.hot?.snapshot(()=>s);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+</script>
+</body>
+</html>
