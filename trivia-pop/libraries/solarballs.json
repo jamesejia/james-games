@@ -1,0 +1,6538 @@
+{
+"id": "solarballs",
+"name": "SolarBalls - Earth and Space",
+"description": "Earth and space science up to 12th-grade level, with a SolarBalls theme. No knowledge of the show needed.",
+"version": "1.0.0",
+"compiled": "2026-12-30",
+"sources": {
+"A2Z": {
+"name": "A2Z Lessons: Plate tectonics",
+"url": "https://a2zlessons.com/learn/plate-tectonics-simply-explained/"
+},
+"ARX": {
+"name": "arXiv: Icy worlds, moons and dwarf planets",
+"url": "https://arxiv.org/html/2511.18776v1"
+},
+"AST": {
+"name": "Astronoo: Geological time and mass extinctions",
+"url": "https://astronoo.com/en/articles/geological-time.html"
+},
+"ASTN": {
+"name": "Astronoo: Moons of the Solar System",
+"url": "https://astronoo.com/en/articles/moons-of-the-solar-system.html"
+},
+"AW": {
+"name": "Aerospaceweb: Atmospheres",
+"url": "https://aerospaceweb.org/question/atmosphere/q0306.shtml"
+},
+"CEL": {
+"name": "CelestiaContent @ 7a0d242",
+"url": "https://github.com/CelestiaProject/CelestiaContent"
+},
+"CK": {
+"name": "Lumen Learning Earth Science: The Sun",
+"url": "https://courses.lumenlearning.com/earthscienceck12/chapter/the-sun/"
+},
+"DL": {
+"name": "Digitally Learn: Plate tectonics",
+"url": "https://digitallylearn.com/geography/plate-tectonics-paradigm/"
+},
+"EAH": {
+"name": "Earth@Home: Geologic time scale",
+"url": "https://earthathome.org/geologic-time-scale/"
+},
+"EBS": {
+"name": "EBSCO: Mass extinctions",
+"url": "https://www.ebsco.com/research-starters/geology/mass-extinctions/"
+},
+"EBSS": {
+"name": "EBSCO: Solar structure and energy",
+"url": "https://www.ebsco.com/research-starters/power-and-energy/solar-structure-and-energy/"
+},
+"FIVE": {
+"name": "Fiveable: Geologic time scale",
+"url": "https://fiveable.me/physical-geology/unit-8/geologic-time-scale-major-events/study-guide/QDnGWq1othf1kRM2"
+},
+"FW": {
+"name": "Geology Fandom wiki: Plate tectonics",
+"url": "https://geology.fandom.com/wiki/Plate_tectonics"
+},
+"GEO": {
+"name": "GeoProwl: The 8 planets",
+"url": "https://geoprowl.com/blog/8-planets-in-order-interactive-guide-students"
+},
+"GI": {
+"name": "GeologyIn: Geological time scale facts",
+"url": "https://www.geologyin.com/2016/12/10-interesting-facts-about-geological.html"
+},
+"GSC": {
+"name": "Geology Science: Mass extinctions",
+"url": "https://geologyscience.com/geology-branches/paleontology/mass-extinctions-in-earths-history/"
+},
+"ICS": {
+"name": "ICS chronostratigraphic chart data (i-c-stratigraphy/chart @ 6c565a0)",
+"url": "https://github.com/i-c-stratigraphy/chart"
+},
+"IEN": {
+"name": "ImportantEduNotes: Ecosystem ecology",
+"url": "https://importantedunotes.com/class-11-biology-ecosystem-ecology/"
+},
+"IU": {
+"name": "Indiana University Pressbooks: Earth's climate system",
+"url": "https://iu.pressbooks.pub/zkilibar/chapter/chapter-1/"
+},
+"KID": {
+"name": "Kids Learn Tools: Solar system",
+"url": "https://kidslearntools.com/solar-system-for-kids/"
+},
+"LA": {
+"name": "Little Astronomy: Moons with atmospheres",
+"url": "https://littleastronomy.com/moons-with-atmospheres/"
+},
+"LASP": {
+"name": "LASP Colorado: Moons of the outer planets",
+"url": "https://lasp.colorado.edu/outerplanets/moons_op.php"
+},
+"LIB": {
+"name": "LibreTexts: Biogeochemical cycles",
+"url": "https://bio.libretexts.org/Bookshelves/Ecology/Environmental_Science_(Ha_and_Schleiger)/02:_Ecology/2.04:_Ecosystems/2.4.03:_Biogeochemical_Cycles"
+},
+"LMU": {
+"name": "LMU Pressbooks: Food chains and food webs",
+"url": "https://lmu.pressbooks.pub/conceptsinbiology/chapter/ecology-of-ecosystems/"
+},
+"LMUB": {
+"name": "LMU Pressbooks: Carbon and nitrogen cycles",
+"url": "https://lmu.pressbooks.pub/conceptsinbiology/chapter/biogeochemical-cycles/"
+},
+"LS": {
+"name": "Live Science: What is plate tectonics",
+"url": "https://www.livescience.com/37706-what-is-plate-tectonics.html"
+},
+"LUM": {
+"name": "Lumen Learning: Other objects in the Solar System",
+"url": "https://courses.lumenlearning.com/suny-earthscience/chapter/other-objects-in-the-solar-system/"
+},
+"MTG": {
+"name": "Magma Tribune: Geologic time",
+"url": "https://magmatribune.com/geologic-time/"
+},
+"NASAAT": {
+"name": "NASA Science: Earth's atmosphere layers",
+"url": "https://science.nasa.gov/earth/earths-atmosphere-a-multi-layered-cake/"
+},
+"NASAF": {
+"name": "NASA Science: Solar System facts",
+"url": "https://science.nasa.gov/solar-system/solar-system-facts/"
+},
+"NASAG": {
+"name": "NASA Science: Greenhouse effect",
+"url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/"
+},
+"NASAK": {
+"name": "NASA Science: Kuiper Belt",
+"url": "https://science.nasa.gov/solar-system/kuiper-belt/"
+},
+"NASAO": {
+"name": "NASA Science: Oort Cloud",
+"url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+},
+"NASAS": {
+"name": "NASA Science: Sun facts",
+"url": "https://science.nasa.gov/sun/facts/"
+},
+"NASAT": {
+"name": "NASA Science: Temperatures across the Solar System",
+"url": "https://science.nasa.gov/solar-system/temperatures-across-our-solar-system/"
+},
+"NCS": {
+"name": "NC State Pressbooks: Ecosystem ecology",
+"url": "https://ncstate.pressbooks.pub/introbio181/chapter/ecosystem-ecology/"
+},
+"NDS": {
+"name": "nasa-data-scraper @ d66b886",
+"url": "https://github.com/devstronomy/nasa-data-scraper"
+},
+"NEU": {
+"name": "Neutrino Research: Planets in order",
+"url": "https://neutrino-research.com/blog/planets-in-order-solar-system/"
+},
+"NG": {
+"name": "National Geographic Education: Sun",
+"url": "https://education.nationalgeographic.org/resource/sun/"
+},
+"NGB": {
+"name": "National Geographic Education: Plate boundaries",
+"url": "https://education.nationalgeographic.org/resource/plate-boundaries/"
+},
+"NGM": {
+"name": "National Geographic Education: MapMaker plate boundaries",
+"url": "https://education.nationalgeographic.org/resource/mapmaker-tectonic-plate-boundaries/"
+},
+"NGS": {
+"name": "National Geographic: Plate tectonics",
+"url": "https://www.nationalgeographic.com/science/article/plate-tectonics"
+},
+"NGV": {
+"name": "National Geographic Education: Plate tectonics",
+"url": "https://education.nationalgeographic.org/resource/plate-tectonics-video/"
+},
+"NOAAG": {
+"name": "NOAA: Basics of the carbon cycle and greenhouse effect",
+"url": "https://www.noaa.gov/basics-of-carbon-cycle-and-greenhouse-effect"
+},
+"NOAAJ": {
+"name": "NOAA JetStream: The atmosphere",
+"url": "https://www.noaa.gov/jetstream/atmosphere"
+},
+"NOAAL": {
+"name": "NOAA JetStream: Layers of the atmosphere",
+"url": "https://www.noaa.gov/jetstream/atmosphere/layers-of-atmosphere"
+},
+"OH": {
+"name": "The Ozone Hole: Atmosphere",
+"url": "https://www.theozonehole.org/atmosphere.htm"
+},
+"ORR": {
+"name": "Orrery",
+"url": "https://ubbiu.github.io/orrery/"
+},
+"OSB": {
+"name": "Lumen Biology 2e: Biogeochemical cycles",
+"url": "https://courses.lumenlearning.com/suny-osbiology2e/chapter/biogeochemical-cycles/"
+},
+"OSX": {
+"name": "OpenStax Astronomy 2e: Ch. 12 summary",
+"url": "https://openstax.org/books/astronomy-2e/pages/12-summary"
+},
+"PB": {
+"name": "BCcampus Physical Geology: Geological time scale",
+"url": "https://opentextbc.ca/physicalgeology2ed/chapter/8-1-the-geological-time-scale/"
+},
+"PEA": {
+"name": "Pearson: Ecosystem ecology study guide",
+"url": "https://www.pearson.com/channels/biology/study-guides/ecosystem-ecology-energy-flow-nutrient-cycling-and"
+},
+"PEA2": {
+"name": "Pearson: Ecosystems study guide",
+"url": "https://www.pearson.com/channels/biology/study-guides/ecosystems-and-energy-structure-function-and-climate"
+},
+"RLC": {
+"name": "Rapid Learning Center: Intro to ecology",
+"url": "http://www.rapidlearningcenter.com/biology/high-school-biology/Introduction-to-Ecology.html"
+},
+"RM": {
+"name": "AskRemmy: Plate tectonics explained",
+"url": "https://askremmy.com/blog/plate-tectonics-explained"
+},
+"SA": {
+"name": "Study Assistant: Ecosystems",
+"url": "https://studyassistant.io/ecosystem-study-guide/"
+},
+"SC": {
+"name": "South Carolina DNR: Plate tectonics",
+"url": "https://www.dnr.sc.gov/geology/pdfs/education/Plate%20Tectonics.pdf"
+},
+"SCR": {
+"name": "Scribd: Plate tectonics and earthquakes",
+"url": "https://www.scribd.com/document/679548067/sci"
+},
+"SEG": {
+"name": "SEG Wiki: Plate tectonics",
+"url": "https://wiki.seg.org/wiki/Plate_tectonics"
+},
+"SF": {
+"name": "StarFYI: Small bodies",
+"url": "https://starfyi.com/guide/small-bodies-asteroids-comets/"
+},
+"SPN": {
+"name": "NASA Space Place: Weather on other planets",
+"url": "https://spaceplace.nasa.gov/weather-on-other-planets/en/"
+},
+"SS": {
+"name": "StarSpark: AP Biology ecology",
+"url": "https://starspark.ai/blog/ap-biology-unit-8-ecology?hsLang=en"
+},
+"STE": {
+"name": "Stellarium solar system data @ f5d3723",
+"url": "https://github.com/Stellarium/stellarium"
+},
+"STU": {
+"name": "Studeli: Ecosystems and food webs",
+"url": "https://studeli.com/s/ecosystems-and-food-webs-tWc0jTTG"
+},
+"TUE": {
+"name": "The Universe Episodes: Planet guide",
+"url": "https://theuniverseepisodes.com/the-9-planets-in-our-solar-system/"
+},
+"UCAR": {
+"name": "UCAR SciEd: Layers of the atmosphere",
+"url": "https://scied.ucar.edu/learning-zone/atmosphere/layers-earths-atmosphere"
+},
+"UCAR2": {
+"name": "UCAR SciEd: Atmosphere layers",
+"url": "https://scied.ucar.edu/atmosphere-layers"
+},
+"USGS": {
+"name": "USGS: Dynamic planet in a nutshell",
+"url": "https://volcanoes.usgs.gov/about/edu/dynamicplanet/nutshell.php"
+},
+"VSB": {
+"name": "Vancouver School Board: Biomes and ecosystems workbook",
+"url": "https://blogs.vsb.bc.ca/ssiddeeq/files/2015/09/BC10_workbook_answers.pdf"
+},
+"WPE": {
+"name": "Wikipedia: Extraterrestrial atmosphere",
+"url": "https://en.m.wikipedia.org/wiki/Extraterrestrial_atmosphere"
+},
+"WPG": {
+"name": "Wikipedia: Geologic time scale",
+"url": "https://en.wikipedia.org/wiki/Jatulian"
+},
+"WPSAT": {
+"name": "Wikipedia: Moons of Saturn",
+"url": "https://en.wikipedia.org/wiki/Moons_of_Saturn"
+}
+},
+"questions": [
+{
+"category": "Plate tectonics",
+"q": "What is Earth's rigid outer shell, broken into moving plates, called?",
+"choices": [
+"The lithosphere",
+"The asthenosphere",
+"The outer core",
+"The troposphere"
+],
+"answer": 0,
+"sources": [
+"NGV",
+"LS"
+],
+"id": "sb-0001"
+},
+{
+"category": "Plate tectonics",
+"q": "The lithosphere is made of the crust and which other part?",
+"choices": [
+"The uppermost mantle",
+"The outer core",
+"The lower mantle",
+"The inner core"
+],
+"answer": 0,
+"sources": [
+"NGB",
+"LS"
+],
+"id": "sb-0002"
+},
+{
+"category": "Plate tectonics",
+"q": "What are the three main types of plate boundary?",
+"choices": [
+"Convergent, divergent and transform",
+"Igneous, sedimentary and metamorphic",
+"Oceanic, coastal and polar",
+"Primary, secondary and tertiary"
+],
+"answer": 0,
+"sources": [
+"NGS",
+"SEG"
+],
+"id": "sb-0003"
+},
+{
+"category": "Plate tectonics",
+"q": "At which type of boundary do two plates move apart?",
+"choices": [
+"Divergent",
+"Convergent",
+"Transform",
+"Passive"
+],
+"answer": 0,
+"sources": [
+"NGS",
+"A2Z"
+],
+"id": "sb-0004"
+},
+{
+"category": "Plate tectonics",
+"q": "At which type of boundary do plates collide?",
+"choices": [
+"Convergent",
+"Divergent",
+"Transform",
+"Passive"
+],
+"answer": 0,
+"sources": [
+"NGS",
+"LS"
+],
+"id": "sb-0005"
+},
+{
+"category": "Plate tectonics",
+"q": "At which type of boundary do two plates slide past each other?",
+"choices": [
+"Transform",
+"Convergent",
+"Divergent",
+"Collisional"
+],
+"answer": 0,
+"sources": [
+"NGB",
+"NGS"
+],
+"id": "sb-0006"
+},
+{
+"category": "Plate tectonics",
+"q": "What is it called when one plate dives beneath another?",
+"choices": [
+"Subduction",
+"Sedimentation",
+"Erosion",
+"Convection"
+],
+"answer": 0,
+"sources": [
+"NGV",
+"NGS"
+],
+"id": "sb-0007"
+},
+{
+"category": "Plate tectonics",
+"q": "Where does most of the world's earthquake activity happen?",
+"choices": [
+"At or near plate boundaries",
+"In the middle of plates",
+"Only at the poles",
+"Evenly everywhere"
+],
+"answer": 0,
+"sources": [
+"USGS",
+"A2Z"
+],
+"id": "sb-0008"
+},
+{
+"category": "Plate tectonics",
+"q": "Which motion in the mantle is thought to help drive the plates?",
+"choices": [
+"Convection currents",
+"Ocean tides",
+"The solar wind",
+"The magnetic field"
+],
+"answer": 0,
+"sources": [
+"USGS",
+"NGM"
+],
+"id": "sb-0009"
+},
+{
+"category": "Plate tectonics",
+"q": "Compared with continental lithosphere, oceanic lithosphere is what?",
+"choices": [
+"Denser",
+"Less dense",
+"Made of lighter minerals",
+"Identical in density"
+],
+"answer": 0,
+"sources": [
+"USGS",
+"FW"
+],
+"id": "sb-0010"
+},
+{
+"category": "Plate tectonics",
+"q": "What landform often runs along a divergent boundary on the ocean floor?",
+"choices": [
+"A mid-ocean ridge",
+"A deep trench",
+"A fold mountain belt",
+"A river delta"
+],
+"answer": 0,
+"sources": [
+"NGB",
+"DL"
+],
+"id": "sb-0011"
+},
+{
+"category": "Plate tectonics",
+"q": "The San Andreas Fault is an example of which boundary type?",
+"choices": [
+"Transform",
+"Divergent",
+"Convergent",
+"Subduction"
+],
+"answer": 0,
+"sources": [
+"SEG",
+"FW"
+],
+"id": "sb-0012"
+},
+{
+"category": "Plate tectonics",
+"q": "What is the deepest ocean trench on Earth?",
+"choices": [
+"The Mariana Trench",
+"The Puerto Rico Trench",
+"The Java Trench",
+"The Peru-Chile Trench"
+],
+"answer": 0,
+"sources": [
+"SEG",
+"RM"
+],
+"id": "sb-0013"
+},
+{
+"category": "Plate tectonics",
+"q": "The Mariana Trench is in which ocean?",
+"choices": [
+"Pacific",
+"Atlantic",
+"Indian",
+"Arctic"
+],
+"answer": 0,
+"sources": [
+"SEG",
+"RM"
+],
+"id": "sb-0014"
+},
+{
+"category": "Plate tectonics",
+"q": "The Mid-Atlantic Ridge is an example of which boundary type?",
+"choices": [
+"Divergent",
+"Convergent",
+"Transform",
+"Subduction"
+],
+"answer": 0,
+"sources": [
+"SEG",
+"DL"
+],
+"id": "sb-0015"
+},
+{
+"category": "Plate tectonics",
+"q": "The Himalayas are still growing because India is pushing into which plate?",
+"choices": [
+"The Eurasian Plate",
+"The African Plate",
+"The Pacific Plate",
+"The Antarctic Plate"
+],
+"answer": 0,
+"sources": [
+"A2Z",
+"RM"
+],
+"id": "sb-0016"
+},
+{
+"category": "Plate tectonics",
+"q": "Who proposed the idea of continental drift in the early 1900s?",
+"choices": [
+"Alfred Wegener",
+"Charles Darwin",
+"Isaac Newton",
+"James Hutton"
+],
+"answer": 0,
+"sources": [
+"SC",
+"DL"
+],
+"id": "sb-0017"
+},
+{
+"category": "Plate tectonics",
+"q": "What is the name of the ancient supercontinent Wegener proposed?",
+"choices": [
+"Pangaea",
+"Atlantis",
+"Eurasia",
+"Antarctica"
+],
+"answer": 0,
+"sources": [
+"RM",
+"DL"
+],
+"id": "sb-0018"
+},
+{
+"category": "Plate tectonics",
+"q": "About when did Pangaea begin to break apart?",
+"choices": [
+"About 200 million years ago",
+"About 2,000 years ago",
+"About 2 million years ago",
+"About 3 billion years ago"
+],
+"answer": 0,
+"sources": [
+"SC",
+"DL"
+],
+"id": "sb-0019"
+},
+{
+"category": "Plate tectonics",
+"q": "The East African Rift is an example of what?",
+"choices": [
+"A divergent boundary",
+"A convergent boundary",
+"A transform fault",
+"An ocean trench"
+],
+"answer": 0,
+"sources": [
+"NGS",
+"A2Z"
+],
+"id": "sb-0020"
+},
+{
+"category": "Plate tectonics",
+"q": "The belt of frequent earthquakes and volcanoes around the Pacific is called what?",
+"choices": [
+"The Ring of Fire",
+"The Horse Latitudes",
+"The Mid-Ocean Ridge",
+"The Coral Triangle"
+],
+"answer": 0,
+"sources": [
+"A2Z",
+"SCR"
+],
+"id": "sb-0021"
+},
+{
+"category": "Earth history",
+"q": "About how old is Earth?",
+"choices": [
+"About 4.5 billion years",
+"About 6 million years",
+"About 450 million years",
+"About 14 billion years"
+],
+"answer": 0,
+"sources": [
+"WPG",
+"MTG"
+],
+"id": "sb-0022"
+},
+{
+"category": "Earth history",
+"q": "The largest known mass extinction came at the end of which period?",
+"choices": [
+"Permian",
+"Cretaceous",
+"Ordovician",
+"Triassic"
+],
+"answer": 0,
+"sources": [
+"AST",
+"WPG"
+],
+"id": "sb-0023"
+},
+{
+"category": "Earth history",
+"q": "The mass extinction that ended the non-avian dinosaurs happened about when?",
+"choices": [
+"66 million years ago",
+"6 million years ago",
+"252 million years ago",
+"650 million years ago"
+],
+"answer": 0,
+"sources": [
+"MTG",
+"FIVE"
+],
+"id": "sb-0024"
+},
+{
+"category": "Earth history",
+"q": "The boundary at the end of the Cretaceous leads into which period?",
+"choices": [
+"Paleogene",
+"Jurassic",
+"Permian",
+"Triassic"
+],
+"answer": 0,
+"sources": [
+"GI",
+"MTG"
+],
+"id": "sb-0025"
+},
+{
+"category": "Earth history",
+"q": "How many major mass extinctions are usually counted?",
+"choices": [
+"Five",
+"Two",
+"Ten",
+"Twenty"
+],
+"answer": 0,
+"sources": [
+"EBS",
+"GI"
+],
+"id": "sb-0026"
+},
+{
+"category": "Earth history",
+"q": "Dinosaurs first appeared during which period?",
+"choices": [
+"Triassic",
+"Cambrian",
+"Permian",
+"Paleogene"
+],
+"answer": 0,
+"sources": [
+"EAH",
+"WPG"
+],
+"id": "sb-0027"
+},
+{
+"category": "Earth history",
+"q": "An asteroid impact near which place is linked to the end-Cretaceous extinction?",
+"choices": [
+"The Yucatán Peninsula",
+"Siberia",
+"Antarctica",
+"Iceland"
+],
+"answer": 0,
+"sources": [
+"MTG",
+"WPG"
+],
+"id": "sb-0028"
+},
+{
+"category": "Earth history",
+"q": "Massive volcanic eruptions in which region are linked to the end-Permian extinction?",
+"choices": [
+"Siberia",
+"Iceland",
+"Hawaii",
+"Italy"
+],
+"answer": 0,
+"sources": [
+"AST",
+"GSC"
+],
+"id": "sb-0029"
+},
+{
+"category": "Earth history",
+"q": "\"Snowball Earth\" glaciations are linked to which period?",
+"choices": [
+"Cryogenian",
+"Jurassic",
+"Devonian",
+"Neogene"
+],
+"answer": 0,
+"sources": [
+"MTG",
+"WPG"
+],
+"id": "sb-0030"
+},
+{
+"category": "Earth history",
+"q": "Which organization maintains the official geologic time scale?",
+"choices": [
+"International Commission on Stratigraphy",
+"World Meteorological Organization",
+"International Astronomical Union",
+"United Nations"
+],
+"answer": 0,
+"sources": [
+"PB",
+"WPG"
+],
+"id": "sb-0031"
+},
+{
+"category": "The Sun",
+"q": "What process powers the Sun?",
+"choices": [
+"Nuclear fusion",
+"Chemical burning",
+"Nuclear fission",
+"Friction"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0032"
+},
+{
+"category": "The Sun",
+"q": "In its core the Sun fuses hydrogen into what?",
+"choices": [
+"Helium",
+"Oxygen",
+"Carbon",
+"Iron"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0033"
+},
+{
+"category": "The Sun",
+"q": "Which layer of the Sun is the hottest?",
+"choices": [
+"The core",
+"The photosphere",
+"The chromosphere",
+"The convective zone"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"CK"
+],
+"id": "sb-0034"
+},
+{
+"category": "The Sun",
+"q": "About how hot is the Sun's core?",
+"choices": [
+"About 15 million °C",
+"About 15,000 °C",
+"About 150,000 °C",
+"About 15 billion °C"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0035"
+},
+{
+"category": "The Sun",
+"q": "What is the visible \"surface\" of the Sun called?",
+"choices": [
+"Photosphere",
+"Corona",
+"Core",
+"Radiative zone"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"CK"
+],
+"id": "sb-0036"
+},
+{
+"category": "The Sun",
+"q": "What is the outermost part of the Sun's atmosphere?",
+"choices": [
+"Corona",
+"Photosphere",
+"Chromosphere",
+"Core"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"CK"
+],
+"id": "sb-0037"
+},
+{
+"category": "The Sun",
+"q": "Which layer lies just above the photosphere?",
+"choices": [
+"Chromosphere",
+"Corona",
+"Radiative zone",
+"Core"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"CK"
+],
+"id": "sb-0038"
+},
+{
+"category": "The Sun",
+"q": "How does the corona's temperature compare with the surface below?",
+"choices": [
+"It is much hotter",
+"It is much colder",
+"It is the same",
+"It is below freezing"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"CK"
+],
+"id": "sb-0039"
+},
+{
+"category": "The Sun",
+"q": "Which list gives the Sun's interior layers from the center outward?",
+"choices": [
+"Core, radiative zone, convective zone",
+"Convective zone, core, radiative zone",
+"Radiative zone, core, convective zone",
+"Corona, core, photosphere"
+],
+"answer": 0,
+"sources": [
+"NG",
+"CK"
+],
+"id": "sb-0040"
+},
+{
+"category": "The Sun",
+"q": "What two elements make up most of the Sun?",
+"choices": [
+"Hydrogen and helium",
+"Oxygen and silicon",
+"Iron and nickel",
+"Nitrogen and oxygen"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"EBSS"
+],
+"id": "sb-0041"
+},
+{
+"category": "The Sun",
+"q": "About how long is one solar activity cycle?",
+"choices": [
+"11 years",
+"1 year",
+"76 years",
+"500 years"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0042"
+},
+{
+"category": "The Sun",
+"q": "About how old is the Sun?",
+"choices": [
+"About 4.5 billion years",
+"About 45 million years",
+"About 450,000 years",
+"About 14 billion years"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0043"
+},
+{
+"category": "The Sun",
+"q": "About how far is the Sun from Earth?",
+"choices": [
+"About 150 million km",
+"About 15 million km",
+"About 1.5 billion km",
+"About 384,000 km"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0044"
+},
+{
+"category": "The Sun",
+"q": "About how much wider than Earth is the Sun?",
+"choices": [
+"About 100 times or a bit more",
+"About 2 times",
+"About 10 times",
+"About 1,000 times"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0045"
+},
+{
+"category": "The Sun",
+"q": "About how many Earth masses does the Sun equal?",
+"choices": [
+"About 330,000",
+"About 330",
+"About 3,300",
+"About 330 million"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0046"
+},
+{
+"category": "The Sun",
+"q": "Which part of the Sun rotates fastest?",
+"choices": [
+"The equator",
+"The poles",
+"All parts rotate equally",
+"Neither, it does not rotate"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0047"
+},
+{
+"category": "The Sun",
+"q": "About how long does the Sun's equator take to rotate once?",
+"choices": [
+"About 25 Earth days",
+"About 25 hours",
+"About 1 year",
+"About 250 days"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0048"
+},
+{
+"category": "The Sun",
+"q": "About how long does the Sun take to orbit the center of the Milky Way once?",
+"choices": [
+"About 230 million years",
+"About 1 year",
+"About 26,000 years",
+"About 4.5 billion years"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0049"
+},
+{
+"category": "The Sun",
+"q": "About how hot is the Sun's photosphere?",
+"choices": [
+"About 5,500 to 6,000 °C",
+"About 500 °C",
+"About 1 million °C",
+"About 15 million °C"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0050"
+},
+{
+"category": "The Sun",
+"q": "What is the closest star to the Sun?",
+"choices": [
+"Proxima Centauri",
+"Sirius",
+"Polaris",
+"Betelgeuse"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0051"
+},
+{
+"category": "The Sun",
+"q": "In which layer of the Sun does nuclear fusion take place?",
+"choices": [
+"The core",
+"The corona",
+"The photosphere",
+"The convective zone"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0052"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Which gas is most abundant in Earth's atmosphere?",
+"choices": [
+"Nitrogen",
+"Oxygen",
+"Carbon dioxide",
+"Argon"
+],
+"answer": 0,
+"sources": [
+"NOAAJ",
+"OH"
+],
+"id": "sb-0053"
+},
+{
+"category": "Atmosphere & climate",
+"q": "About what percentage of the atmosphere is oxygen?",
+"choices": [
+"About 21%",
+"About 78%",
+"About 1%",
+"About 50%"
+],
+"answer": 0,
+"sources": [
+"OH",
+"IU"
+],
+"id": "sb-0054"
+},
+{
+"category": "Atmosphere & climate",
+"q": "About what percentage of the atmosphere is nitrogen?",
+"choices": [
+"About 78%",
+"About 21%",
+"About 50%",
+"About 95%"
+],
+"answer": 0,
+"sources": [
+"OH",
+"IU"
+],
+"id": "sb-0055"
+},
+{
+"category": "Atmosphere & climate",
+"q": "What is the third most abundant gas in dry air?",
+"choices": [
+"Argon",
+"Carbon dioxide",
+"Helium",
+"Methane"
+],
+"answer": 0,
+"sources": [
+"NOAAG",
+"IU"
+],
+"id": "sb-0056"
+},
+{
+"category": "Atmosphere & climate",
+"q": "In which atmospheric layer does most weather happen?",
+"choices": [
+"Troposphere",
+"Stratosphere",
+"Mesosphere",
+"Thermosphere"
+],
+"answer": 0,
+"sources": [
+"NOAAL",
+"NASAAT"
+],
+"id": "sb-0057"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Which is the lowest layer of the atmosphere?",
+"choices": [
+"Troposphere",
+"Stratosphere",
+"Exosphere",
+"Mesosphere"
+],
+"answer": 0,
+"sources": [
+"NOAAL",
+"UCAR"
+],
+"id": "sb-0058"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Which layer lies directly above the troposphere?",
+"choices": [
+"Stratosphere",
+"Mesosphere",
+"Thermosphere",
+"Exosphere"
+],
+"answer": 0,
+"sources": [
+"NASAAT",
+"UCAR"
+],
+"id": "sb-0059"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Which layer lies directly above the stratosphere?",
+"choices": [
+"Mesosphere",
+"Thermosphere",
+"Troposphere",
+"Exosphere"
+],
+"answer": 0,
+"sources": [
+"NASAAT",
+"UCAR"
+],
+"id": "sb-0060"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Which layer sits between the mesosphere and the exosphere?",
+"choices": [
+"Thermosphere",
+"Stratosphere",
+"Troposphere",
+"Ionosphere only"
+],
+"answer": 0,
+"sources": [
+"NOAAL",
+"NASAAT"
+],
+"id": "sb-0061"
+},
+{
+"category": "Atmosphere & climate",
+"q": "What is the outermost layer of the atmosphere?",
+"choices": [
+"Exosphere",
+"Thermosphere",
+"Mesosphere",
+"Stratosphere"
+],
+"answer": 0,
+"sources": [
+"NOAAL",
+"UCAR"
+],
+"id": "sb-0062"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Which layer contains the ozone layer?",
+"choices": [
+"Stratosphere",
+"Troposphere",
+"Mesosphere",
+"Exosphere"
+],
+"answer": 0,
+"sources": [
+"NASAAT",
+"UCAR"
+],
+"id": "sb-0063"
+},
+{
+"category": "Atmosphere & climate",
+"q": "In the troposphere, what happens to temperature as you climb?",
+"choices": [
+"It falls",
+"It rises",
+"It stays constant",
+"It doubles"
+],
+"answer": 0,
+"sources": [
+"NOAAL",
+"NASAAT"
+],
+"id": "sb-0064"
+},
+{
+"category": "Atmosphere & climate",
+"q": "In the stratosphere, what happens to temperature as you climb?",
+"choices": [
+"It rises",
+"It falls",
+"It stays constant",
+"It drops to absolute zero"
+],
+"answer": 0,
+"sources": [
+"NOAAL",
+"NASAAT"
+],
+"id": "sb-0065"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Why does the stratosphere warm with height?",
+"choices": [
+"Ozone absorbs ultraviolet light",
+"It is closer to the Moon",
+"Volcanoes heat it",
+"Friction from satellites"
+],
+"answer": 0,
+"sources": [
+"NASAAT",
+"UCAR2"
+],
+"id": "sb-0066"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Which gas in the stratosphere blocks much of the Sun's ultraviolet light?",
+"choices": [
+"Ozone",
+"Nitrogen",
+"Argon",
+"Neon"
+],
+"answer": 0,
+"sources": [
+"NASAAT",
+"IU"
+],
+"id": "sb-0067"
+},
+{
+"category": "Atmosphere & climate",
+"q": "What do greenhouse gases do?",
+"choices": [
+"Trap heat near Earth's surface",
+"Block all sunlight",
+"Create gravity",
+"Cool the core"
+],
+"answer": 0,
+"sources": [
+"NASAG",
+"IU"
+],
+"id": "sb-0068"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Which of these is a greenhouse gas?",
+"choices": [
+"Water vapor",
+"Argon",
+"Nitrogen",
+"Oxygen"
+],
+"answer": 0,
+"sources": [
+"NASAG",
+"IU"
+],
+"id": "sb-0069"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Without the greenhouse effect, Earth would be what?",
+"choices": [
+"Much colder",
+"Much hotter",
+"Unchanged",
+"Without oxygen"
+],
+"answer": 0,
+"sources": [
+"OH",
+"IU"
+],
+"id": "sb-0070"
+},
+{
+"category": "Ecosystems",
+"q": "What is each feeding position in a food chain called?",
+"choices": [
+"A trophic level",
+"A biome",
+"A niche",
+"A habitat"
+],
+"answer": 0,
+"sources": [
+"LMU",
+"NCS"
+],
+"id": "sb-0071"
+},
+{
+"category": "Ecosystems",
+"q": "Which organisms make up the first trophic level?",
+"choices": [
+"Producers",
+"Herbivores",
+"Top predators",
+"Decomposers"
+],
+"answer": 0,
+"sources": [
+"SA",
+"STU"
+],
+"id": "sb-0072"
+},
+{
+"category": "Ecosystems",
+"q": "What does a primary consumer eat?",
+"choices": [
+"Producers",
+"Secondary consumers",
+"Only decomposers",
+"Top predators"
+],
+"answer": 0,
+"sources": [
+"STU",
+"SA"
+],
+"id": "sb-0073"
+},
+{
+"category": "Ecosystems",
+"q": "What is a network of interconnected food chains called?",
+"choices": [
+"A food web",
+"A food pyramid",
+"A nutrient cycle",
+"A population"
+],
+"answer": 0,
+"sources": [
+"PEA",
+"SA"
+],
+"id": "sb-0074"
+},
+{
+"category": "Ecosystems",
+"q": "Organisms that make their own food are called what?",
+"choices": [
+"Autotrophs",
+"Heterotrophs",
+"Detritivores",
+"Parasites"
+],
+"answer": 0,
+"sources": [
+"PEA2",
+"RLC"
+],
+"id": "sb-0075"
+},
+{
+"category": "Ecosystems",
+"q": "Organisms that depend on other organisms for food are called what?",
+"choices": [
+"Heterotrophs",
+"Autotrophs",
+"Producers",
+"Photosynthesizers"
+],
+"answer": 0,
+"sources": [
+"RLC",
+"PEA2"
+],
+"id": "sb-0076"
+},
+{
+"category": "Ecosystems",
+"q": "In ecosystems, matter is recycled but what is steadily lost between levels?",
+"choices": [
+"Usable energy",
+"Carbon atoms",
+"Nitrogen atoms",
+"Water molecules"
+],
+"answer": 0,
+"sources": [
+"PEA",
+"SA"
+],
+"id": "sb-0077"
+},
+{
+"category": "Ecosystems",
+"q": "Why are there usually fewer top predators than producers?",
+"choices": [
+"Less energy is available at each higher level",
+"Predators cannot reproduce",
+"Producers eat predators",
+"Sunlight only reaches predators"
+],
+"answer": 0,
+"sources": [
+"SA",
+"LMU"
+],
+"id": "sb-0078"
+},
+{
+"category": "Ecosystems",
+"q": "Which process removes carbon dioxide from the air and makes organic carbon?",
+"choices": [
+"Photosynthesis",
+"Respiration",
+"Combustion",
+"Erosion"
+],
+"answer": 0,
+"sources": [
+"OSB",
+"LIB"
+],
+"id": "sb-0079"
+},
+{
+"category": "Ecosystems",
+"q": "Which process returns carbon from living things to the air as carbon dioxide?",
+"choices": [
+"Respiration",
+"Photosynthesis",
+"Nitrogen fixation",
+"Condensation"
+],
+"answer": 0,
+"sources": [
+"OSB",
+"LIB"
+],
+"id": "sb-0080"
+},
+{
+"category": "Ecosystems",
+"q": "What converts nitrogen gas into forms living things can use?",
+"choices": [
+"Nitrogen fixation",
+"Photosynthesis",
+"Transpiration",
+"Fermentation"
+],
+"answer": 0,
+"sources": [
+"OSB",
+"LIB"
+],
+"id": "sb-0081"
+},
+{
+"category": "Ecosystems",
+"q": "Which organisms carry out most biological nitrogen fixation?",
+"choices": [
+"Bacteria",
+"Mushrooms",
+"Mosses",
+"Insects"
+],
+"answer": 0,
+"sources": [
+"OSB",
+"LMUB"
+],
+"id": "sb-0082"
+},
+{
+"category": "Ecosystems",
+"q": "What is the main reservoir of nitrogen, as a gas, that must be \"fixed\" before use?",
+"choices": [
+"The atmosphere",
+"The Sun",
+"Granite",
+"The ozone layer"
+],
+"answer": 0,
+"sources": [
+"OSB",
+"LMUB"
+],
+"id": "sb-0083"
+},
+{
+"category": "Ecosystems",
+"q": "Photosynthesis turns solar energy into what kind of energy?",
+"choices": [
+"Chemical energy",
+"Nuclear energy",
+"Magnetic energy",
+"Sound energy"
+],
+"answer": 0,
+"sources": [
+"VSB",
+"LIB"
+],
+"id": "sb-0084"
+},
+{
+"category": "Ecosystems",
+"q": "Which process turns nitrate back into nitrogen gas?",
+"choices": [
+"Denitrification",
+"Nitrogen fixation",
+"Assimilation",
+"Evaporation"
+],
+"answer": 0,
+"sources": [
+"VSB",
+"SS"
+],
+"id": "sb-0085"
+},
+{
+"category": "Ecosystems",
+"q": "What is the movement of nutrients between living things and the environment called?",
+"choices": [
+"A biogeochemical cycle",
+"A food chain",
+"A succession",
+"A trophic cascade"
+],
+"answer": 0,
+"sources": [
+"IEN",
+"PEA"
+],
+"id": "sb-0086"
+},
+{
+"category": "Dwarf planets & small bodies",
+"q": "How many planets does the Solar System have?",
+"choices": [
+"Eight",
+"Seven",
+"Nine",
+"Twelve"
+],
+"answer": 0,
+"sources": [
+"NASAF",
+"KID"
+],
+"id": "sb-0087"
+},
+{
+"category": "Dwarf planets & small bodies",
+"q": "The Kuiper Belt lies beyond the orbit of which planet?",
+"choices": [
+"Neptune",
+"Jupiter",
+"Saturn",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"NASAK",
+"LUM"
+],
+"id": "sb-0088"
+},
+{
+"category": "Dwarf planets & small bodies",
+"q": "What is the largest object in the asteroid belt?",
+"choices": [
+"Ceres",
+"Vesta",
+"Pallas",
+"Hygiea"
+],
+"answer": 0,
+"sources": [
+"LUM",
+"SF"
+],
+"id": "sb-0089"
+},
+{
+"category": "Dwarf planets & small bodies",
+"q": "The distant spherical shell of icy bodies around the Solar System is called what?",
+"choices": [
+"The Oort Cloud",
+"The Kuiper Belt",
+"The asteroid belt",
+"The ring system"
+],
+"answer": 0,
+"sources": [
+"NASAO",
+"LUM"
+],
+"id": "sb-0090"
+},
+{
+"category": "Dwarf planets & small bodies",
+"q": "Long-period comets are thought to come mainly from where?",
+"choices": [
+"The Oort Cloud",
+"The asteroid belt",
+"Jupiter's moons",
+"The Sun"
+],
+"answer": 0,
+"sources": [
+"LUM",
+"SF"
+],
+"id": "sb-0091"
+},
+{
+"category": "Dwarf planets & small bodies",
+"q": "Short-period comets mostly come from where?",
+"choices": [
+"The Kuiper Belt region",
+"The Oort Cloud",
+"The asteroid belt",
+"Mercury's orbit"
+],
+"answer": 0,
+"sources": [
+"LUM",
+"SF"
+],
+"id": "sb-0092"
+},
+{
+"category": "Moons",
+"q": "Which moon has an atmosphere thicker than Earth's?",
+"choices": [
+"Titan",
+"Europa",
+"The Moon",
+"Callisto"
+],
+"answer": 0,
+"sources": [
+"OSX",
+"WPE"
+],
+"id": "sb-0093"
+},
+{
+"category": "Moons",
+"q": "What gas makes up most of Titan's atmosphere?",
+"choices": [
+"Nitrogen",
+"Oxygen",
+"Carbon dioxide",
+"Helium"
+],
+"answer": 0,
+"sources": [
+"LASP",
+"ARX"
+],
+"id": "sb-0094"
+},
+{
+"category": "Moons",
+"q": "Neptune's moon Triton has geysers that erupt mainly what?",
+"choices": [
+"Nitrogen",
+"Liquid water",
+"Sulfur dioxide",
+"Molten iron"
+],
+"answer": 0,
+"sources": [
+"OSX",
+"AW"
+],
+"id": "sb-0095"
+},
+{
+"category": "Moons",
+"q": "Which Saturn moon shoots water-rich plumes from \"tiger stripes\"?",
+"choices": [
+"Enceladus",
+"Mimas",
+"Iapetus",
+"Rhea"
+],
+"answer": 0,
+"sources": [
+"ASTN",
+"WPSAT"
+],
+"id": "sb-0096"
+},
+{
+"category": "Moons",
+"q": "Io's thin atmosphere is mainly which gas, from its volcanoes?",
+"choices": [
+"Sulfur dioxide",
+"Oxygen",
+"Nitrogen",
+"Hydrogen"
+],
+"answer": 0,
+"sources": [
+"AW",
+"LA"
+],
+"id": "sb-0097"
+},
+{
+"category": "Planets",
+"q": "Which planet is the hottest on average?",
+"choices": [
+"Venus",
+"Mercury",
+"Mars",
+"Jupiter"
+],
+"answer": 0,
+"sources": [
+"NASAT",
+"NEU"
+],
+"id": "sb-0098"
+},
+{
+"category": "Planets",
+"q": "Venus is hotter than Mercury mainly because of what?",
+"choices": [
+"A thick atmosphere trapping heat",
+"Being closer to the Sun",
+"Nuclear fusion",
+"Its many moons"
+],
+"answer": 0,
+"sources": [
+"NEU",
+"TUE"
+],
+"id": "sb-0099"
+},
+{
+"category": "Planets",
+"q": "Which planet has the famous storm called the Great Red Spot?",
+"choices": [
+"Jupiter",
+"Saturn",
+"Neptune",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"NASAT",
+"GEO"
+],
+"id": "sb-0100"
+},
+{
+"category": "Planets",
+"q": "Which planet's axis is tilted about 98 degrees, so it spins on its side?",
+"choices": [
+"Uranus",
+"Neptune",
+"Saturn",
+"Venus"
+],
+"answer": 0,
+"sources": [
+"SPN",
+"GEO"
+],
+"id": "sb-0101"
+},
+{
+"category": "Planets",
+"q": "Which planet is home to Olympus Mons?",
+"choices": [
+"Mars",
+"Venus",
+"Earth",
+"Mercury"
+],
+"answer": 0,
+"sources": [
+"NEU",
+"TUE"
+],
+"id": "sb-0102"
+},
+{
+"category": "Planets",
+"q": "Which planet has the strongest winds?",
+"choices": [
+"Neptune",
+"Mercury",
+"Mars",
+"Earth"
+],
+"answer": 0,
+"sources": [
+"TUE",
+"GEO"
+],
+"id": "sb-0103"
+},
+{
+"category": "Planets",
+"q": "What gives Mars its red color?",
+"choices": [
+"Iron oxide (rust)",
+"Sulfur clouds",
+"Copper",
+"Red algae"
+],
+"answer": 0,
+"sources": [
+"KID",
+"TUE"
+],
+"id": "sb-0104"
+},
+{
+"category": "Planets",
+"q": "What gas makes up most of Venus's thick atmosphere?",
+"choices": [
+"Carbon dioxide",
+"Nitrogen",
+"Oxygen",
+"Hydrogen"
+],
+"answer": 0,
+"sources": [
+"NEU",
+"ORR"
+],
+"id": "sb-0105"
+},
+{
+"category": "Atmosphere & climate",
+"q": "How many major layers does Earth's atmosphere have?",
+"choices": [
+"Five",
+"Two",
+"Three",
+"Nine"
+],
+"answer": 0,
+"sources": [
+"NOAAL",
+"NASAAT"
+],
+"id": "sb-0106"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Which list gives the atmosphere's layers from the ground up?",
+"choices": [
+"Troposphere, stratosphere, mesosphere",
+"Stratosphere, troposphere, mesosphere",
+"Mesosphere, stratosphere, troposphere",
+"Troposphere, mesosphere, stratosphere"
+],
+"answer": 0,
+"sources": [
+"NASAAT",
+"UCAR"
+],
+"id": "sb-0107"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Which layer absorbs high-energy X-rays and ultraviolet light, heating it strongly?",
+"choices": [
+"Thermosphere",
+"Troposphere",
+"Mesosphere",
+"The ground layer"
+],
+"answer": 0,
+"sources": [
+"NOAAL",
+"UCAR2"
+],
+"id": "sb-0108"
+},
+{
+"category": "Atmosphere & climate",
+"q": "Why would the very hot thermosphere still feel cold to your skin?",
+"choices": [
+"There are too few molecules to pass on much heat",
+"It is always in shadow",
+"It is full of ice",
+"Gravity removes heat"
+],
+"answer": 0,
+"sources": [
+"NOAAL",
+"UCAR2"
+],
+"id": "sb-0109"
+},
+{
+"category": "Atmosphere & climate",
+"q": "The top of the stratosphere is roughly how high?",
+"choices": [
+"About 50 km",
+"About 5 km",
+"About 500 km",
+"About 5,000 km"
+],
+"answer": 0,
+"sources": [
+"NOAAL",
+"UCAR"
+],
+"id": "sb-0110"
+},
+{
+"category": "Plate tectonics",
+"q": "About how fast do tectonic plates typically move?",
+"choices": [
+"A few centimeters per year",
+"A few meters per day",
+"A few kilometers per year",
+"A few millimeters per century"
+],
+"answer": 0,
+"sources": [
+"NGS",
+"NGM"
+],
+"id": "sb-0111"
+},
+{
+"category": "Plate tectonics",
+"q": "When two ocean plates converge and one sinks, what forms on the seafloor?",
+"choices": [
+"A deep trench",
+"A mid-ocean ridge",
+"A rift valley",
+"A coral atoll"
+],
+"answer": 0,
+"sources": [
+"SEG",
+"RM"
+],
+"id": "sb-0112"
+},
+{
+"category": "Plate tectonics",
+"q": "At which kind of boundary is new crust created?",
+"choices": [
+"Divergent",
+"Convergent",
+"Transform",
+"Collision"
+],
+"answer": 0,
+"sources": [
+"NGV",
+"A2Z"
+],
+"id": "sb-0113"
+},
+{
+"category": "Plate tectonics",
+"q": "What often develops near a convergent boundary where subduction occurs?",
+"choices": [
+"A chain of volcanoes",
+"A rift valley",
+"A mid-ocean ridge",
+"A river delta"
+],
+"answer": 0,
+"sources": [
+"NGB",
+"RM"
+],
+"id": "sb-0114"
+},
+{
+"category": "Plate tectonics",
+"q": "When Pangaea split, what was the southern landmass called?",
+"choices": [
+"Gondwanaland",
+"Laurasia",
+"Eurasia",
+"Panthalassa"
+],
+"answer": 0,
+"sources": [
+"SC",
+"DL"
+],
+"id": "sb-0115"
+},
+{
+"category": "Plate tectonics",
+"q": "When Pangaea split, what was the northern landmass called?",
+"choices": [
+"Laurasia",
+"Gondwanaland",
+"Antarctica",
+"Panthalassa"
+],
+"answer": 0,
+"sources": [
+"SC",
+"DL"
+],
+"id": "sb-0116"
+},
+{
+"category": "The Sun",
+"q": "What kind of star is the Sun often called?",
+"choices": [
+"A yellow dwarf",
+"A red supergiant",
+"A neutron star",
+"A white dwarf"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0117"
+},
+{
+"category": "The Sun",
+"q": "What happens to the Sun's magnetic field about every 11 years?",
+"choices": [
+"It reverses polarity",
+"It disappears forever",
+"It doubles the Sun's size",
+"Nothing ever changes"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0118"
+},
+{
+"category": "The Sun",
+"q": "About how far away is Proxima Centauri, the nearest star beyond the Sun?",
+"choices": [
+"About 4.24 light-years",
+"About 8 light-minutes",
+"About 424 light-years",
+"About 42,000 light-years"
+],
+"answer": 0,
+"sources": [
+"NASAS",
+"NG"
+],
+"id": "sb-0119"
+},
+{
+"category": "Ecosystems",
+"q": "Where does most of the energy that enters food webs first come from?",
+"choices": [
+"The Sun",
+"The Moon",
+"Rocks",
+"Wind"
+],
+"answer": 0,
+"sources": [
+"RLC",
+"LIB"
+],
+"id": "sb-0120"
+},
+{
+"category": "Ecosystems",
+"q": "What mainly limits how long a food chain can be?",
+"choices": [
+"Energy lost at each level",
+"The number of rocks",
+"The length of the day",
+"The color of the producers"
+],
+"answer": 0,
+"sources": [
+"LMU",
+"NCS"
+],
+"id": "sb-0121"
+},
+{
+"category": "Ecosystems",
+"q": "Can one species feed at more than one trophic level?",
+"choices": [
+"Yes, for example omnivores",
+"No, never",
+"Only producers can",
+"Only decomposers in winter"
+],
+"answer": 0,
+"sources": [
+"STU",
+"LMU"
+],
+"id": "sb-0122"
+},
+{
+"category": "Ecosystems",
+"q": "In the carbon cycle, carbon in the atmosphere is mostly in what form?",
+"choices": [
+"Carbon dioxide",
+"Pure diamond",
+"Table sugar",
+"Carbon steel"
+],
+"answer": 0,
+"sources": [
+"OSB",
+"SS"
+],
+"id": "sb-0123"
+},
+{
+"category": "Ecosystems",
+"q": "Burning fossil fuels returns carbon to the air mainly as what?",
+"choices": [
+"Carbon dioxide",
+"Nitrogen gas",
+"Ozone",
+"Argon"
+],
+"answer": 0,
+"sources": [
+"OSB",
+"SS"
+],
+"id": "sb-0124"
+},
+{
+"category": "Ecosystems",
+"q": "Which of these is one of the major biogeochemical cycles?",
+"choices": [
+"The water cycle",
+"The lunar cycle",
+"The sunspot cycle",
+"The business cycle"
+],
+"answer": 0,
+"sources": [
+"SS",
+"PEA"
+],
+"id": "sb-0125"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Mercury?",
+"choices": [
+"4,900 km",
+"9,800 km",
+"1,200 km",
+"2,400 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0126"
+},
+{
+"category": "Planets",
+"q": "About how long is one year on Mercury?",
+"choices": [
+"About 88 Earth days",
+"About 22 Earth days",
+"About 350 Earth days",
+"About 180 Earth days"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0127"
+},
+{
+"category": "Planets",
+"q": "About how long does Mercury take to spin once on its axis?",
+"choices": [
+"About 59 Earth days",
+"About 150 Earth days",
+"About 290 Earth days",
+"About 12 Earth days"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0128"
+},
+{
+"category": "Size & composition",
+"q": "Mercury's mass is about how many times Earth's mass?",
+"choices": [
+"0.055 × Earth",
+"0.022 × Earth",
+"0.011 × Earth",
+"0.14 × Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0129"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Mercury?",
+"choices": [
+"5.4 g/cm³",
+"14.1 g/cm³",
+"3.0 g/cm³",
+"1.9 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0130"
+},
+{
+"category": "Size & composition",
+"q": "Ignoring spin, about how strong is gravity at the \"surface\" radius of Mercury?",
+"choices": [
+"3.7 m/s²",
+"2.0 m/s²",
+"1.1 m/s²",
+"11.1 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0131"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Venus?",
+"choices": [
+"12,000 km",
+"3,000 km",
+"24,000 km",
+"48,000 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0132"
+},
+{
+"category": "Planets",
+"q": "About how long is one year on Venus?",
+"choices": [
+"About 220 Earth days",
+"About 110 Earth days",
+"About 450 Earth days",
+"About 56 Earth days"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0133"
+},
+{
+"category": "Planets",
+"q": "About how long does Venus take to spin once on its axis?",
+"choices": [
+"About 240 Earth days",
+"About 1,200 Earth days",
+"About 49 Earth days",
+"About 610 Earth days"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0134"
+},
+{
+"category": "Size & composition",
+"q": "Venus's mass is about how many times Earth's mass?",
+"choices": [
+"0.82 × Earth",
+"0.16 × Earth",
+"2 × Earth",
+"4.1 × Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0135"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Venus?",
+"choices": [
+"5.2 g/cm³",
+"9.4 g/cm³",
+"2.9 g/cm³",
+"1.8 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0136"
+},
+{
+"category": "Size & composition",
+"q": "Ignoring spin, about how strong is gravity at the \"surface\" radius of Venus?",
+"choices": [
+"8.9 m/s²",
+"2.7 m/s²",
+"16.0 m/s²",
+"4.9 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0137"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Earth?",
+"choices": [
+"13,000 km",
+"6,400 km",
+"3,200 km",
+"26,000 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0138"
+},
+{
+"category": "Planets",
+"q": "About how long is one year on Earth?",
+"choices": [
+"About 370 Earth days",
+"About 2 Earth years",
+"About 91 Earth days",
+"About 4 Earth years"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0139"
+},
+{
+"category": "Planets",
+"q": "About how long does Earth take to spin once on its axis?",
+"choices": [
+"About 24 hours",
+"About 4.8 hours",
+"About 2.5 Earth days",
+"About 5 Earth days"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0140"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Earth?",
+"choices": [
+"5.5 g/cm³",
+"14.3 g/cm³",
+"9.9 g/cm³",
+"3.0 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0141"
+},
+{
+"category": "Size & composition",
+"q": "Ignoring spin, about how strong is gravity at the \"surface\" radius of Earth?",
+"choices": [
+"9.8 m/s²",
+"17.6 m/s²",
+"5.4 m/s²",
+"29.4 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0142"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Mars?",
+"choices": [
+"6,800 km",
+"14,000 km",
+"3,400 km",
+"1,700 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0143"
+},
+{
+"category": "Planets",
+"q": "About how long is one year on Mars?",
+"choices": [
+"About 690 Earth days",
+"About 340 Earth days",
+"About 3.8 Earth years",
+"About 170 Earth days"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0144"
+},
+{
+"category": "Planets",
+"q": "About how long does Mars take to spin once on its axis?",
+"choices": [
+"About 25 hours",
+"About 4.9 hours",
+"About 2.6 Earth days",
+"About 9.8 hours"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0145"
+},
+{
+"category": "Size & composition",
+"q": "Mars's mass is about how many times Earth's mass?",
+"choices": [
+"0.11 × Earth",
+"0.54 × Earth",
+"0.043 × Earth",
+"0.27 × Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0146"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Mars?",
+"choices": [
+"3.9 g/cm³",
+"7.0 g/cm³",
+"10.2 g/cm³",
+"1.4 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0147"
+},
+{
+"category": "Size & composition",
+"q": "Ignoring spin, about how strong is gravity at the \"surface\" radius of Mars?",
+"choices": [
+"3.7 m/s²",
+"1.1 m/s²",
+"6.7 m/s²",
+"2.0 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0148"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Jupiter?",
+"choices": [
+"140,000 km",
+"71,000 km",
+"570,000 km",
+"36,000 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0149"
+},
+{
+"category": "Planets",
+"q": "About how long is one year on Jupiter?",
+"choices": [
+"About 12 Earth years",
+"About 47 Earth years",
+"About 5.9 Earth years",
+"About 3 Earth years"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0150"
+},
+{
+"category": "Planets",
+"q": "About how long does Jupiter take to spin once on its axis?",
+"choices": [
+"About 9.9 hours",
+"About 2 hours",
+"About 25 hours",
+"About 4 hours"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0151"
+},
+{
+"category": "Size & composition",
+"q": "Jupiter's mass is about how many times Earth's mass?",
+"choices": [
+"320 × Earth",
+"790 × Earth",
+"1,600 × Earth",
+"130 × Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0152"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Jupiter?",
+"choices": [
+"1.2 g/cm³",
+"3.2 g/cm³",
+"2.2 g/cm³",
+"0.7 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0153"
+},
+{
+"category": "Size & composition",
+"q": "Ignoring spin, about how strong is gravity at the \"surface\" radius of Jupiter?",
+"choices": [
+"24.8 m/s²",
+"7.4 m/s²",
+"74.4 m/s²",
+"13.6 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0154"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Saturn?",
+"choices": [
+"120,000 km",
+"480,000 km",
+"240,000 km",
+"30,000 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0155"
+},
+{
+"category": "Planets",
+"q": "About how long is one year on Saturn?",
+"choices": [
+"About 29 Earth years",
+"About 7.4 Earth years",
+"About 59 Earth years",
+"About 15 Earth years"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0156"
+},
+{
+"category": "Planets",
+"q": "About how long does Saturn take to spin once on its axis?",
+"choices": [
+"About 11 hours",
+"About 2.2 Earth days",
+"About 4.3 hours",
+"About 27 hours"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0157"
+},
+{
+"category": "Size & composition",
+"q": "Saturn's mass is about how many times Earth's mass?",
+"choices": [
+"95 × Earth",
+"240 × Earth",
+"19 × Earth",
+"38 × Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0158"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Saturn?",
+"choices": [
+"0.6 g/cm³",
+"1.1 g/cm³",
+"0.2 g/cm³",
+"1.6 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0159"
+},
+{
+"category": "Size & composition",
+"q": "Ignoring spin, about how strong is gravity at the \"surface\" radius of Saturn?",
+"choices": [
+"10.4 m/s²",
+"31.3 m/s²",
+"3.1 m/s²",
+"18.8 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0160"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Uranus?",
+"choices": [
+"51,000 km",
+"100,000 km",
+"13,000 km",
+"200,000 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0161"
+},
+{
+"category": "Planets",
+"q": "About how long is one year on Uranus?",
+"choices": [
+"About 84 Earth years",
+"About 340 Earth years",
+"About 42 Earth years",
+"About 170 Earth years"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0162"
+},
+{
+"category": "Planets",
+"q": "About how long does Uranus take to spin once on its axis?",
+"choices": [
+"About 17 hours",
+"About 3.4 hours",
+"About 3.6 Earth days",
+"About 6.9 hours"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0163"
+},
+{
+"category": "Size & composition",
+"q": "Uranus's mass is about how many times Earth's mass?",
+"choices": [
+"15 × Earth",
+"73 × Earth",
+"36 × Earth",
+"5.8 × Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0164"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Uranus?",
+"choices": [
+"1.2 g/cm³",
+"0.7 g/cm³",
+"3.2 g/cm³",
+"2.2 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0165"
+},
+{
+"category": "Size & composition",
+"q": "Ignoring spin, about how strong is gravity at the \"surface\" radius of Uranus?",
+"choices": [
+"8.9 m/s²",
+"26.6 m/s²",
+"4.9 m/s²",
+"16.0 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0166"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Neptune?",
+"choices": [
+"50,000 km",
+"25,000 km",
+"12,000 km",
+"99,000 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0167"
+},
+{
+"category": "Planets",
+"q": "About how long is one year on Neptune?",
+"choices": [
+"About 160 Earth years",
+"About 82 Earth years",
+"About 41 Earth years",
+"About 330 Earth years"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0168"
+},
+{
+"category": "Planets",
+"q": "About how long does Neptune take to spin once on its axis?",
+"choices": [
+"About 16 hours",
+"About 6.4 hours",
+"About 3.2 hours",
+"About 3.4 Earth days"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0169"
+},
+{
+"category": "Size & composition",
+"q": "Neptune's mass is about how many times Earth's mass?",
+"choices": [
+"17 × Earth",
+"6.8 × Earth",
+"86 × Earth",
+"43 × Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0170"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Neptune?",
+"choices": [
+"1.6 g/cm³",
+"0.6 g/cm³",
+"4.2 g/cm³",
+"0.9 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0171"
+},
+{
+"category": "Size & composition",
+"q": "Ignoring spin, about how strong is gravity at the \"surface\" radius of Neptune?",
+"choices": [
+"11.1 m/s²",
+"20.0 m/s²",
+"33.4 m/s²",
+"6.1 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0172"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the largest by diameter?",
+"choices": [
+"Jupiter",
+"Venus",
+"Uranus",
+"Saturn"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0173"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the second largest by diameter?",
+"choices": [
+"Saturn",
+"Jupiter",
+"Uranus",
+"Mercury"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0174"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the third largest by diameter?",
+"choices": [
+"Uranus",
+"Mars",
+"Saturn",
+"Jupiter"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0175"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the fourth largest by diameter?",
+"choices": [
+"Neptune",
+"Mars",
+"Uranus",
+"Saturn"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0176"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the fifth largest by diameter?",
+"choices": [
+"Earth",
+"Jupiter",
+"Mercury",
+"Neptune"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0177"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the sixth largest by diameter?",
+"choices": [
+"Venus",
+"Uranus",
+"Jupiter",
+"Mercury"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0178"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the seventh largest by diameter?",
+"choices": [
+"Mars",
+"Venus",
+"Mercury",
+"Neptune"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0179"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the eighth largest by diameter?",
+"choices": [
+"Mercury",
+"Jupiter",
+"Earth",
+"Venus"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0180"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the most massive?",
+"choices": [
+"Jupiter",
+"Earth",
+"Saturn",
+"Mercury"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0181"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the second most massive?",
+"choices": [
+"Saturn",
+"Mercury",
+"Neptune",
+"Jupiter"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0182"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the third most massive?",
+"choices": [
+"Neptune",
+"Venus",
+"Jupiter",
+"Mercury"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0183"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the fourth most massive?",
+"choices": [
+"Uranus",
+"Earth",
+"Jupiter",
+"Mercury"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0184"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the fifth most massive?",
+"choices": [
+"Earth",
+"Mercury",
+"Venus",
+"Saturn"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0185"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the sixth most massive?",
+"choices": [
+"Venus",
+"Jupiter",
+"Earth",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0186"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the seventh most massive?",
+"choices": [
+"Mars",
+"Earth",
+"Saturn",
+"Neptune"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0187"
+},
+{
+"category": "Size & composition",
+"q": "Which planet is the eighth most massive?",
+"choices": [
+"Mercury",
+"Jupiter",
+"Venus",
+"Uranus"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0188"
+},
+{
+"category": "Planets",
+"q": "Which planet is first from the Sun?",
+"choices": [
+"Mercury",
+"Neptune",
+"Jupiter",
+"Uranus"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0189"
+},
+{
+"category": "Planets",
+"q": "Which planet is second from the Sun?",
+"choices": [
+"Venus",
+"Jupiter",
+"Neptune",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0190"
+},
+{
+"category": "Planets",
+"q": "Which planet is third from the Sun?",
+"choices": [
+"Earth",
+"Mercury",
+"Venus",
+"Neptune"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0191"
+},
+{
+"category": "Planets",
+"q": "Which planet is fourth from the Sun?",
+"choices": [
+"Mars",
+"Uranus",
+"Earth",
+"Neptune"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0192"
+},
+{
+"category": "Planets",
+"q": "Which planet is fifth from the Sun?",
+"choices": [
+"Jupiter",
+"Mars",
+"Uranus",
+"Venus"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0193"
+},
+{
+"category": "Planets",
+"q": "Which planet is sixth from the Sun?",
+"choices": [
+"Saturn",
+"Jupiter",
+"Mercury",
+"Venus"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0194"
+},
+{
+"category": "Planets",
+"q": "Which planet is seventh from the Sun?",
+"choices": [
+"Uranus",
+"Jupiter",
+"Earth",
+"Venus"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0195"
+},
+{
+"category": "Planets",
+"q": "Which planet is eighth from the Sun?",
+"choices": [
+"Neptune",
+"Saturn",
+"Jupiter",
+"Mercury"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0196"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of our Moon?",
+"choices": [
+"3,500 km",
+"6,900 km",
+"14,000 km",
+"870 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0197"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of our Moon?",
+"choices": [
+"3.34 g/cm³",
+"5.18 g/cm³",
+"7.02 g/cm³",
+"2.17 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0198"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on our Moon?",
+"choices": [
+"1.6 m/s²",
+"0.73 m/s²",
+"8.1 m/s²",
+"0.32 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0199"
+},
+{
+"category": "Moons",
+"q": "Phobos is a moon of which world?",
+"choices": [
+"Mars",
+"Neptune",
+"Pluto",
+"Saturn"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0200"
+},
+{
+"category": "Moons",
+"q": "About how long does Phobos take to orbit its planet?",
+"choices": [
+"About 7.7 hours",
+"About 3.8 hours",
+"About 15 hours",
+"About 1.9 hours"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"STE"
+],
+"id": "sb-0201"
+},
+{
+"category": "Moons",
+"q": "Deimos is a moon of which world?",
+"choices": [
+"Mars",
+"Jupiter",
+"Uranus",
+"Pluto"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0202"
+},
+{
+"category": "Moons",
+"q": "About how long does Deimos take to orbit its planet?",
+"choices": [
+"About 30 hours",
+"About 15 hours",
+"About 2.5 days",
+"About 5.1 days"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"STE"
+],
+"id": "sb-0203"
+},
+{
+"category": "Moons",
+"q": "Io is a moon of which world?",
+"choices": [
+"Jupiter",
+"Saturn",
+"Earth",
+"Neptune"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0204"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Io?",
+"choices": [
+"3,600 km",
+"7,300 km",
+"1,800 km",
+"15,000 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0205"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Io?",
+"choices": [
+"3.53 g/cm³",
+"2.29 g/cm³",
+"5.47 g/cm³",
+"7.41 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0206"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Io?",
+"choices": [
+"1.8 m/s²",
+"9 m/s²",
+"4.1 m/s²",
+"0.81 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0207"
+},
+{
+"category": "Moons",
+"q": "Europa is a moon of which world?",
+"choices": [
+"Jupiter",
+"Saturn",
+"Earth",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0208"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Europa?",
+"choices": [
+"3,100 km",
+"780 km",
+"12,000 km",
+"1,600 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0209"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Europa?",
+"choices": [
+"3.01 g/cm³",
+"1.96 g/cm³",
+"6.33 g/cm³",
+"1.36 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0210"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Europa?",
+"choices": [
+"1.3 m/s²",
+"6.6 m/s²",
+"3 m/s²",
+"0.26 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0211"
+},
+{
+"category": "Moons",
+"q": "Ganymede is a moon of which world?",
+"choices": [
+"Jupiter",
+"Uranus",
+"Saturn",
+"Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0212"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Ganymede?",
+"choices": [
+"5,300 km",
+"1,300 km",
+"2,600 km",
+"21,000 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0213"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Ganymede?",
+"choices": [
+"1.94 g/cm³",
+"4.08 g/cm³",
+"0.87 g/cm³",
+"1.26 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0214"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Ganymede?",
+"choices": [
+"1.4 m/s²",
+"3.3 m/s²",
+"0.29 m/s²",
+"0.64 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0215"
+},
+{
+"category": "Moons",
+"q": "Astrodude's pop quiz: Callisto is a moon of which world?",
+"choices": [
+"Jupiter",
+"Uranus",
+"Pluto",
+"Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0216"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Callisto?",
+"choices": [
+"4,800 km",
+"2,400 km",
+"1,200 km",
+"9,600 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0217"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Callisto?",
+"choices": [
+"1.83 g/cm³",
+"0.83 g/cm³",
+"3.85 g/cm³",
+"1.19 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0218"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Callisto?",
+"choices": [
+"1.2 m/s²",
+"0.56 m/s²",
+"2.8 m/s²",
+"6.2 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0219"
+},
+{
+"category": "Moons",
+"q": "Amalthea is a moon of which world?",
+"choices": [
+"Jupiter",
+"Pluto",
+"Saturn",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0220"
+},
+{
+"category": "Moons",
+"q": "Himalia is a moon of which world?",
+"choices": [
+"Jupiter",
+"Neptune",
+"Pluto",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0221"
+},
+{
+"category": "Moons",
+"q": "Thebe is a moon of which world?",
+"choices": [
+"Jupiter",
+"Earth",
+"Pluto",
+"Neptune"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0222"
+},
+{
+"category": "Moons",
+"q": "Metis is a moon of which world?",
+"choices": [
+"Jupiter",
+"Neptune",
+"Mars",
+"Uranus"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0223"
+},
+{
+"category": "Moons",
+"q": "Adrastea is a moon of which world?",
+"choices": [
+"Jupiter",
+"Mars",
+"Pluto",
+"Earth"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0224"
+},
+{
+"category": "Moons",
+"q": "Astrodude's pop quiz: Mimas is a moon of which world?",
+"choices": [
+"Saturn",
+"Jupiter",
+"Mars",
+"Pluto"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0225"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Mimas?",
+"choices": [
+"400 km",
+"200 km",
+"790 km",
+"1,600 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0226"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Mimas?",
+"choices": [
+"1.15 g/cm³",
+"1.78 g/cm³",
+"2.41 g/cm³",
+"0.75 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0227"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Mimas?",
+"choices": [
+"0.064 m/s²",
+"0.029 m/s²",
+"0.013 m/s²",
+"0.32 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0228"
+},
+{
+"category": "Moons",
+"q": "Enceladus is a moon of which world?",
+"choices": [
+"Saturn",
+"Uranus",
+"Neptune",
+"Pluto"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0229"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Enceladus?",
+"choices": [
+"500 km",
+"250 km",
+"1,000 km",
+"130 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0230"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Enceladus?",
+"choices": [
+"1.61 g/cm³",
+"0.72 g/cm³",
+"1.05 g/cm³",
+"3.38 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0231"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Enceladus?",
+"choices": [
+"0.11 m/s²",
+"0.023 m/s²",
+"0.57 m/s²",
+"0.26 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0232"
+},
+{
+"category": "Moons",
+"q": "Tethys is a moon of which world?",
+"choices": [
+"Saturn",
+"Mars",
+"Uranus",
+"Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0233"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Tethys?",
+"choices": [
+"1,100 km",
+"270 km",
+"530 km",
+"2,100 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0234"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Tethys?",
+"choices": [
+"0.98 g/cm³",
+"0.44 g/cm³",
+"1.53 g/cm³",
+"2.07 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0235"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Tethys?",
+"choices": [
+"0.15 m/s²",
+"0.066 m/s²",
+"0.029 m/s²",
+"0.73 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0236"
+},
+{
+"category": "Moons",
+"q": "Dione is a moon of which world?",
+"choices": [
+"Saturn",
+"Earth",
+"Pluto",
+"Uranus"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0237"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Dione?",
+"choices": [
+"1,100 km",
+"280 km",
+"4,500 km",
+"560 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0238"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Dione?",
+"choices": [
+"1.48 g/cm³",
+"2.29 g/cm³",
+"3.10 g/cm³",
+"0.67 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0239"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Dione?",
+"choices": [
+"0.23 m/s²",
+"0.53 m/s²",
+"0.1 m/s²",
+"1.2 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0240"
+},
+{
+"category": "Moons",
+"q": "Rhea is a moon of which world?",
+"choices": [
+"Saturn",
+"Neptune",
+"Mars",
+"Jupiter"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0241"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Rhea?",
+"choices": [
+"1,500 km",
+"760 km",
+"6,100 km",
+"380 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0242"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Rhea?",
+"choices": [
+"1.23 g/cm³",
+"2.59 g/cm³",
+"0.56 g/cm³",
+"0.80 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0243"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Rhea?",
+"choices": [
+"0.26 m/s²",
+"1.3 m/s²",
+"0.12 m/s²",
+"0.053 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0244"
+},
+{
+"category": "Moons",
+"q": "Titan is a moon of which world?",
+"choices": [
+"Saturn",
+"Pluto",
+"Mars",
+"Uranus"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0245"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Titan?",
+"choices": [
+"5,100 km",
+"1,300 km",
+"21,000 km",
+"2,600 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0246"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Titan?",
+"choices": [
+"1.88 g/cm³",
+"0.85 g/cm³",
+"3.95 g/cm³",
+"1.22 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0247"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Titan?",
+"choices": [
+"1.4 m/s²",
+"0.61 m/s²",
+"6.8 m/s²",
+"0.27 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0248"
+},
+{
+"category": "Moons",
+"q": "Astrodude's pop quiz: Hyperion is a moon of which world?",
+"choices": [
+"Saturn",
+"Uranus",
+"Mars",
+"Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0249"
+},
+{
+"category": "Moons",
+"q": "Iapetus is a moon of which world?",
+"choices": [
+"Saturn",
+"Uranus",
+"Pluto",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0250"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Iapetus?",
+"choices": [
+"1,500 km",
+"730 km",
+"370 km",
+"5,900 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0251"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Iapetus?",
+"choices": [
+"1.09 g/cm³",
+"2.29 g/cm³",
+"0.71 g/cm³",
+"1.69 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0252"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Iapetus?",
+"choices": [
+"0.22 m/s²",
+"0.1 m/s²",
+"1.1 m/s²",
+"0.51 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0253"
+},
+{
+"category": "Moons",
+"q": "Phoebe is a moon of which world?",
+"choices": [
+"Saturn",
+"Earth",
+"Jupiter",
+"Pluto"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0254"
+},
+{
+"category": "Moons",
+"q": "About how long does Phoebe take to orbit its planet?",
+"choices": [
+"About 550 days",
+"About 1,100 days",
+"About 2,200 days",
+"About 270 days"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"STE"
+],
+"id": "sb-0255"
+},
+{
+"category": "Moons",
+"q": "Janus is a moon of which world?",
+"choices": [
+"Saturn",
+"Uranus",
+"Earth",
+"Pluto"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0256"
+},
+{
+"category": "Moons",
+"q": "Epimetheus is a moon of which world?",
+"choices": [
+"Saturn",
+"Jupiter",
+"Neptune",
+"Pluto"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0257"
+},
+{
+"category": "Moons",
+"q": "Pan is a moon of which world?",
+"choices": [
+"Saturn",
+"Neptune",
+"Earth",
+"Pluto"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0258"
+},
+{
+"category": "Moons",
+"q": "Astrodude's pop quiz: Atlas is a moon of which world?",
+"choices": [
+"Saturn",
+"Mars",
+"Earth",
+"Neptune"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0259"
+},
+{
+"category": "Moons",
+"q": "Prometheus is a moon of which world?",
+"choices": [
+"Saturn",
+"Jupiter",
+"Pluto",
+"Earth"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0260"
+},
+{
+"category": "Moons",
+"q": "Pandora is a moon of which world?",
+"choices": [
+"Saturn",
+"Mars",
+"Jupiter",
+"Pluto"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0261"
+},
+{
+"category": "Moons",
+"q": "Miranda is a moon of which world?",
+"choices": [
+"Uranus",
+"Saturn",
+"Jupiter",
+"Pluto"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0262"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Miranda?",
+"choices": [
+"470 km",
+"240 km",
+"940 km",
+"1,900 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0263"
+},
+{
+"category": "Moons",
+"q": "Ariel is a moon of which world?",
+"choices": [
+"Uranus",
+"Pluto",
+"Jupiter",
+"Earth"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0264"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Ariel?",
+"choices": [
+"1,200 km",
+"2,300 km",
+"290 km",
+"4,600 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0265"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Ariel?",
+"choices": [
+"1.57 g/cm³",
+"3.29 g/cm³",
+"0.70 g/cm³",
+"1.02 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0266"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Ariel?",
+"choices": [
+"0.25 m/s²",
+"0.051 m/s²",
+"0.58 m/s²",
+"1.3 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0267"
+},
+{
+"category": "Moons",
+"q": "Umbriel is a moon of which world?",
+"choices": [
+"Uranus",
+"Jupiter",
+"Earth",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0268"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Umbriel?",
+"choices": [
+"1,200 km",
+"290 km",
+"580 km",
+"4,700 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0269"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Umbriel?",
+"choices": [
+"1.49 g/cm³",
+"3.14 g/cm³",
+"0.67 g/cm³",
+"0.97 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0270"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Umbriel?",
+"choices": [
+"0.24 m/s²",
+"1.2 m/s²",
+"0.11 m/s²",
+"0.049 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0271"
+},
+{
+"category": "Moons",
+"q": "Astrodude's pop quiz: Titania is a moon of which world?",
+"choices": [
+"Uranus",
+"Earth",
+"Neptune",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0272"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Titania?",
+"choices": [
+"1,600 km",
+"390 km",
+"6,300 km",
+"790 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0273"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Titania?",
+"choices": [
+"1.64 g/cm³",
+"0.74 g/cm³",
+"3.45 g/cm³",
+"2.55 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0274"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Titania?",
+"choices": [
+"0.36 m/s²",
+"0.83 m/s²",
+"1.8 m/s²",
+"0.16 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0275"
+},
+{
+"category": "Moons",
+"q": "Oberon is a moon of which world?",
+"choices": [
+"Uranus",
+"Neptune",
+"Mars",
+"Jupiter"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0276"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Oberon?",
+"choices": [
+"1,500 km",
+"6,100 km",
+"3,000 km",
+"380 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0277"
+},
+{
+"category": "Moons",
+"q": "Puck is a moon of which world?",
+"choices": [
+"Uranus",
+"Jupiter",
+"Pluto",
+"Earth"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0278"
+},
+{
+"category": "Moons",
+"q": "Cordelia is a moon of which world?",
+"choices": [
+"Uranus",
+"Jupiter",
+"Earth",
+"Neptune"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0279"
+},
+{
+"category": "Moons",
+"q": "Ophelia is a moon of which world?",
+"choices": [
+"Uranus",
+"Earth",
+"Neptune",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0280"
+},
+{
+"category": "Moons",
+"q": "Triton is a moon of which world?",
+"choices": [
+"Neptune",
+"Uranus",
+"Saturn",
+"Mars"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0281"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Triton?",
+"choices": [
+"2,700 km",
+"11,000 km",
+"680 km",
+"1,400 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0282"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Triton?",
+"choices": [
+"2.06 g/cm³",
+"4.33 g/cm³",
+"3.19 g/cm³",
+"1.34 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0283"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Triton?",
+"choices": [
+"0.78 m/s²",
+"1.8 m/s²",
+"3.9 m/s²",
+"0.16 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0284"
+},
+{
+"category": "Moons",
+"q": "Astrodude's pop quiz: Nereid is a moon of which world?",
+"choices": [
+"Neptune",
+"Mars",
+"Jupiter",
+"Pluto"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0285"
+},
+{
+"category": "Moons",
+"q": "About how long does Nereid take to orbit its planet?",
+"choices": [
+"About 360 days",
+"About 180 days",
+"About 1,400 days",
+"About 720 days"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"STE"
+],
+"id": "sb-0286"
+},
+{
+"category": "Moons",
+"q": "Proteus is a moon of which world?",
+"choices": [
+"Neptune",
+"Earth",
+"Mars",
+"Pluto"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0287"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Proteus?",
+"choices": [
+"420 km",
+"100 km",
+"840 km",
+"210 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0288"
+},
+{
+"category": "Moons",
+"q": "About how long does Proteus take to orbit its planet?",
+"choices": [
+"About 27 hours",
+"About 4.5 days",
+"About 6.7 hours",
+"About 2.2 days"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"STE"
+],
+"id": "sb-0289"
+},
+{
+"category": "Moons",
+"q": "Larissa is a moon of which world?",
+"choices": [
+"Neptune",
+"Earth",
+"Saturn",
+"Jupiter"
+],
+"answer": 0,
+"sources": [
+"NDS",
+"STE"
+],
+"id": "sb-0290"
+},
+{
+"category": "Moons",
+"q": "Charon is a moon of which world?",
+"choices": [
+"Pluto",
+"Uranus",
+"Mars",
+"Jupiter"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0291"
+},
+{
+"category": "Size & composition",
+"q": "About what is the diameter of Charon?",
+"choices": [
+"1,200 km",
+"300 km",
+"610 km",
+"4,800 km"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0292"
+},
+{
+"category": "Moons",
+"q": "About how long does Charon take to orbit its planet?",
+"choices": [
+"About 6.4 days",
+"About 3.2 days",
+"About 26 days",
+"About 13 days"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"STE"
+],
+"id": "sb-0293"
+},
+{
+"category": "Size & composition",
+"q": "About what is the average density of Charon?",
+"choices": [
+"1.67 g/cm³",
+"0.75 g/cm³",
+"1.09 g/cm³",
+"2.60 g/cm³"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0294"
+},
+{
+"category": "Moons",
+"q": "About how strong is surface gravity on Charon?",
+"choices": [
+"0.28 m/s²",
+"0.65 m/s²",
+"1.4 m/s²",
+"0.13 m/s²"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0295"
+},
+{
+"category": "Moons",
+"q": "Nix is a moon of which world?",
+"choices": [
+"Pluto",
+"Mars",
+"Earth",
+"Jupiter"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0296"
+},
+{
+"category": "Moons",
+"q": "Hydra is a moon of which world?",
+"choices": [
+"Pluto",
+"Mars",
+"Jupiter",
+"Neptune"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0297"
+},
+{
+"category": "Moons",
+"q": "About how long does Hydra take to orbit its planet?",
+"choices": [
+"About 38 days",
+"About 9.6 days",
+"About 19 days",
+"About 77 days"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"STE"
+],
+"id": "sb-0298"
+},
+{
+"category": "Moons",
+"q": "Astrodude's pop quiz: Kerberos is a moon of which world?",
+"choices": [
+"Pluto",
+"Earth",
+"Saturn",
+"Jupiter"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0299"
+},
+{
+"category": "Moons",
+"q": "About how long does Kerberos take to orbit its planet?",
+"choices": [
+"About 32 days",
+"About 16 days",
+"About 8.1 days",
+"About 65 days"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"STE"
+],
+"id": "sb-0300"
+},
+{
+"category": "Moons",
+"q": "Styx is a moon of which world?",
+"choices": [
+"Pluto",
+"Earth",
+"Jupiter",
+"Neptune"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0301"
+},
+{
+"category": "Size & composition",
+"q": "Which is the largest moon in the Solar System by diameter?",
+"choices": [
+"Ganymede",
+"Europa",
+"Titania",
+"Charon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0302"
+},
+{
+"category": "Size & composition",
+"q": "Which is the second largest moon in the Solar System by diameter?",
+"choices": [
+"Titan",
+"Callisto",
+"Titania",
+"Ganymede"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0303"
+},
+{
+"category": "Size & composition",
+"q": "Which is the third largest moon in the Solar System by diameter?",
+"choices": [
+"Callisto",
+"Charon",
+"Europa",
+"Umbriel"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0304"
+},
+{
+"category": "Size & composition",
+"q": "Which is the fourth largest moon in the Solar System by diameter?",
+"choices": [
+"Io",
+"Rhea",
+"Titan",
+"Charon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0305"
+},
+{
+"category": "Size & composition",
+"q": "Which is the fifth largest moon in the Solar System by diameter?",
+"choices": [
+"Earth's Moon",
+"Europa",
+"Umbriel",
+"Ariel"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0306"
+},
+{
+"category": "Size & composition",
+"q": "Which is the sixth largest moon in the Solar System by diameter?",
+"choices": [
+"Europa",
+"Dione",
+"Mimas",
+"Triton"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0307"
+},
+{
+"category": "Size & composition",
+"q": "Which is the seventh largest moon in the Solar System by diameter?",
+"choices": [
+"Triton",
+"Mimas",
+"Callisto",
+"Earth's Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0308"
+},
+{
+"category": "Size & composition",
+"q": "Which is the eighth largest moon in the Solar System by diameter?",
+"choices": [
+"Titania",
+"Earth's Moon",
+"Ganymede",
+"Tethys"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0309"
+},
+{
+"category": "Moons",
+"q": "Which is the largest of Saturn's moons?",
+"choices": [
+"Titan",
+"Atlas",
+"Epimetheus",
+"Pandora"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0310"
+},
+{
+"category": "Moons",
+"q": "Which is the largest of Jupiter's moons?",
+"choices": [
+"Ganymede",
+"Metis",
+"Thebe",
+"Adrastea"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0311"
+},
+{
+"category": "Moons",
+"q": "Which is the largest of Uranus's moons?",
+"choices": [
+"Titania",
+"Umbriel",
+"Ariel",
+"Oberon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0312"
+},
+{
+"category": "Moons",
+"q": "Which is the largest of Neptune's moons?",
+"choices": [
+"Triton",
+"Rhea",
+"Larissa",
+"Proteus"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0313"
+},
+{
+"category": "Moons",
+"q": "Which is the largest of Pluto's moons?",
+"choices": [
+"Charon",
+"Europa",
+"Rhea",
+"Titania"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS",
+"STE"
+],
+"id": "sb-0314"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Ganymede's mass is about what?",
+"choices": [
+"2 × the Moon",
+"5 × the Moon",
+"0.4 × the Moon",
+"0.81 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0315"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Titan's mass is about what?",
+"choices": [
+"1.8 × the Moon",
+"9.2 × the Moon",
+"4.6 × the Moon",
+"0.37 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0316"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Callisto's mass is about what?",
+"choices": [
+"1.5 × the Moon",
+"0.29 × the Moon",
+"3.7 × the Moon",
+"7.3 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0317"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Io's mass is about what?",
+"choices": [
+"1.2 × the Moon",
+"6.1 × the Moon",
+"0.49 × the Moon",
+"0.24 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0318"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Europa's mass is about what?",
+"choices": [
+"0.65 × the Moon",
+"3.3 × the Moon",
+"0.13 × the Moon",
+"1.6 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0319"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Triton's mass is about what?",
+"choices": [
+"0.29 × the Moon",
+"0.058 × the Moon",
+"0.73 × the Moon",
+"0.12 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0320"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Titania's mass is about what?",
+"choices": [
+"0.046 × the Moon",
+"0.11 × the Moon",
+"0.0092 × the Moon",
+"0.018 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0321"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Rhea's mass is about what?",
+"choices": [
+"0.031 × the Moon",
+"0.013 × the Moon",
+"0.078 × the Moon",
+"0.0063 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0322"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Iapetus's mass is about what?",
+"choices": [
+"0.025 × the Moon",
+"0.0098 × the Moon",
+"0.061 × the Moon",
+"0.12 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0323"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Charon's mass is about what?",
+"choices": [
+"0.021 × the Moon",
+"0.11 × the Moon",
+"0.0085 × the Moon",
+"0.0043 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0324"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Umbriel's mass is about what?",
+"choices": [
+"0.017 × the Moon",
+"0.085 × the Moon",
+"0.043 × the Moon",
+"0.0068 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0325"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Ariel's mass is about what?",
+"choices": [
+"0.017 × the Moon",
+"0.0035 × the Moon",
+"0.043 × the Moon",
+"0.087 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0326"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Dione's mass is about what?",
+"choices": [
+"0.015 × the Moon",
+"0.003 × the Moon",
+"0.037 × the Moon",
+"0.075 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0327"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Tethys's mass is about what?",
+"choices": [
+"0.0084 × the Moon",
+"0.021 × the Moon",
+"0.0034 × the Moon",
+"0.042 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0328"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Enceladus's mass is about what?",
+"choices": [
+"0.0015 × the Moon",
+"0.00059 × the Moon",
+"0.00029 × the Moon",
+"0.0073 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0329"
+},
+{
+"category": "Size & composition",
+"q": "Compared with Earth's Moon, Mimas's mass is about what?",
+"choices": [
+"0.00051 × the Moon",
+"0.0001 × the Moon",
+"0.0002 × the Moon",
+"0.0013 × the Moon"
+],
+"answer": 0,
+"sources": [
+"CEL",
+"NDS"
+],
+"id": "sb-0330"
+},
+{
+"category": "Earth history",
+"q": "About when did the Cambrian Period begin?",
+"choices": [
+"About 540 million years ago",
+"About 162 million years ago",
+"About 918 million years ago",
+"About 1.4 billion years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0331"
+},
+{
+"category": "Earth history",
+"q": "Which period came immediately after the Cambrian?",
+"choices": [
+"Ordovician",
+"Paleogene",
+"Triassic",
+"Neogene"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0332"
+},
+{
+"category": "Earth history",
+"q": "About how long did the Cambrian Period last?",
+"choices": [
+"About 54 million years",
+"About 150 million years",
+"About 30 million years",
+"About 97 million years"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0333"
+},
+{
+"category": "Earth history",
+"q": "The Cambrian Period belongs to which era?",
+"choices": [
+"Paleozoic",
+"Mesozoic",
+"Proterozoic",
+"Cenozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0334"
+},
+{
+"category": "Earth history",
+"q": "About when did the Ordovician Period begin?",
+"choices": [
+"About 486 million years ago",
+"About 146 million years ago",
+"About 267 million years ago",
+"About 1.3 billion years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0335"
+},
+{
+"category": "Earth history",
+"q": "Which period came immediately after the Ordovician?",
+"choices": [
+"Silurian",
+"Triassic",
+"Paleogene",
+"Devonian"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0336"
+},
+{
+"category": "Earth history",
+"q": "About how long did the Ordovician Period last?",
+"choices": [
+"About 42 million years",
+"About 110 million years",
+"About 23 million years",
+"About 76 million years"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0337"
+},
+{
+"category": "Earth history",
+"q": "The Ordovician Period belongs to which era?",
+"choices": [
+"Paleozoic",
+"Mesozoic",
+"Proterozoic",
+"Cenozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0338"
+},
+{
+"category": "Earth history",
+"q": "About when did the Silurian Period begin?",
+"choices": [
+"About 444 million years ago",
+"About 133 million years ago",
+"About 1.2 billion years ago",
+"About 244 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0339"
+},
+{
+"category": "Earth history",
+"q": "Which period came immediately after the Silurian?",
+"choices": [
+"Devonian",
+"Jurassic",
+"Carboniferous",
+"Triassic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0340"
+},
+{
+"category": "Earth history",
+"q": "About how long did the Silurian Period last?",
+"choices": [
+"About 24 million years",
+"About 8.5 million years",
+"About 44 million years",
+"About 13 million years"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0341"
+},
+{
+"category": "Earth history",
+"q": "The Silurian Period belongs to which era?",
+"choices": [
+"Paleozoic",
+"Mesozoic",
+"Cenozoic",
+"Proterozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0342"
+},
+{
+"category": "Earth history",
+"q": "About when did the Devonian Period begin?",
+"choices": [
+"About 419 million years ago",
+"About 1.1 billion years ago",
+"About 126 million years ago",
+"About 713 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0343"
+},
+{
+"category": "Earth history",
+"q": "Which period came immediately after the Devonian?",
+"choices": [
+"Carboniferous",
+"Cambrian",
+"Paleogene",
+"Neogene"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0344"
+},
+{
+"category": "Earth history",
+"q": "About how long did the Devonian Period last?",
+"choices": [
+"About 60 million years",
+"About 160 million years",
+"About 33 million years",
+"About 21 million years"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0345"
+},
+{
+"category": "Earth history",
+"q": "The Devonian Period belongs to which era?",
+"choices": [
+"Paleozoic",
+"Cenozoic",
+"Proterozoic",
+"Mesozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0346"
+},
+{
+"category": "Earth history",
+"q": "About when did the Carboniferous Period begin?",
+"choices": [
+"About 359 million years ago",
+"About 610 million years ago",
+"About 108 million years ago",
+"About 197 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0347"
+},
+{
+"category": "Earth history",
+"q": "Which period came immediately after the Carboniferous?",
+"choices": [
+"Permian",
+"Cambrian",
+"Jurassic",
+"Neogene"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0348"
+},
+{
+"category": "Earth history",
+"q": "About how long did the Carboniferous Period last?",
+"choices": [
+"About 60 million years",
+"About 160 million years",
+"About 21 million years",
+"About 110 million years"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0349"
+},
+{
+"category": "Earth history",
+"q": "The Carboniferous Period belongs to which era?",
+"choices": [
+"Paleozoic",
+"Proterozoic",
+"Mesozoic",
+"Cenozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0350"
+},
+{
+"category": "Earth history",
+"q": "About when did the Permian Period begin?",
+"choices": [
+"About 299 million years ago",
+"About 508 million years ago",
+"About 164 million years ago",
+"About 89.7 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0351"
+},
+{
+"category": "Earth history",
+"q": "Which period came immediately after the Permian?",
+"choices": [
+"Triassic",
+"Cretaceous",
+"Quaternary",
+"Ordovician"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0352"
+},
+{
+"category": "Earth history",
+"q": "About how long did the Permian Period last?",
+"choices": [
+"About 47 million years",
+"About 85 million years",
+"About 26 million years",
+"About 130 million years"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0353"
+},
+{
+"category": "Earth history",
+"q": "The Permian Period belongs to which era?",
+"choices": [
+"Paleozoic",
+"Mesozoic",
+"Cenozoic",
+"Proterozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0354"
+},
+{
+"category": "Earth history",
+"q": "About when did the Triassic Period begin?",
+"choices": [
+"About 252 million years ago",
+"About 75.6 million years ago",
+"About 428 million years ago",
+"About 139 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0355"
+},
+{
+"category": "Earth history",
+"q": "Which period came immediately after the Triassic?",
+"choices": [
+"Jurassic",
+"Silurian",
+"Devonian",
+"Carboniferous"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0356"
+},
+{
+"category": "Earth history",
+"q": "About how long did the Triassic Period last?",
+"choices": [
+"About 51 million years",
+"About 140 million years",
+"About 91 million years",
+"About 28 million years"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0357"
+},
+{
+"category": "Earth history",
+"q": "The Triassic Period belongs to which era?",
+"choices": [
+"Mesozoic",
+"Paleozoic",
+"Cenozoic",
+"Proterozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0358"
+},
+{
+"category": "Earth history",
+"q": "About when did the Jurassic Period begin?",
+"choices": [
+"About 201 million years ago",
+"About 60.4 million years ago",
+"About 342 million years ago",
+"About 111 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0359"
+},
+{
+"category": "Earth history",
+"q": "Which period came immediately after the Jurassic?",
+"choices": [
+"Cretaceous",
+"Neogene",
+"Quaternary",
+"Devonian"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0360"
+},
+{
+"category": "Earth history",
+"q": "About how long did the Jurassic Period last?",
+"choices": [
+"About 57 million years",
+"About 20 million years",
+"About 150 million years",
+"About 31 million years"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0361"
+},
+{
+"category": "Earth history",
+"q": "The Jurassic Period belongs to which era?",
+"choices": [
+"Mesozoic",
+"Cenozoic",
+"Paleozoic",
+"Proterozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0362"
+},
+{
+"category": "Earth history",
+"q": "About when did the Cretaceous Period begin?",
+"choices": [
+"About 144 million years ago",
+"About 375 million years ago",
+"About 43.2 million years ago",
+"About 245 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0363"
+},
+{
+"category": "Earth history",
+"q": "Which period came immediately after the Cretaceous?",
+"choices": [
+"Paleogene",
+"Silurian",
+"Jurassic",
+"Triassic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0364"
+},
+{
+"category": "Earth history",
+"q": "About how long did the Cretaceous Period last?",
+"choices": [
+"About 78 million years",
+"About 140 million years",
+"About 43 million years",
+"About 210 million years"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0365"
+},
+{
+"category": "Earth history",
+"q": "The Cretaceous Period belongs to which era?",
+"choices": [
+"Mesozoic",
+"Cenozoic",
+"Proterozoic",
+"Paleozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0366"
+},
+{
+"category": "Earth history",
+"q": "About when did the Paleogene Period begin?",
+"choices": [
+"About 66 million years ago",
+"About 36.3 million years ago",
+"About 172 million years ago",
+"About 112 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0367"
+},
+{
+"category": "Earth history",
+"q": "Which period came immediately after the Paleogene?",
+"choices": [
+"Neogene",
+"Cretaceous",
+"Triassic",
+"Ordovician"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0368"
+},
+{
+"category": "Earth history",
+"q": "About how long did the Paleogene Period last?",
+"choices": [
+"About 43 million years",
+"About 24 million years",
+"About 77 million years",
+"About 15 million years"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0369"
+},
+{
+"category": "Earth history",
+"q": "The Paleogene Period belongs to which era?",
+"choices": [
+"Cenozoic",
+"Paleozoic",
+"Proterozoic",
+"Mesozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0370"
+},
+{
+"category": "Earth history",
+"q": "About when did the Neogene Period begin?",
+"choices": [
+"About 23 million years ago",
+"About 12.7 million years ago",
+"About 59.9 million years ago",
+"About 39.1 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0371"
+},
+{
+"category": "Earth history",
+"q": "Which period came immediately after the Neogene?",
+"choices": [
+"Quaternary",
+"Jurassic",
+"Triassic",
+"Silurian"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0372"
+},
+{
+"category": "Earth history",
+"q": "About how long did the Neogene Period last?",
+"choices": [
+"About 20 million years",
+"About 11 million years",
+"About 7.2 million years",
+"About 37 million years"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0373"
+},
+{
+"category": "Earth history",
+"q": "The Neogene Period belongs to which era?",
+"choices": [
+"Cenozoic",
+"Paleozoic",
+"Mesozoic",
+"Proterozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0374"
+},
+{
+"category": "Earth history",
+"q": "About when did the Quaternary Period begin?",
+"choices": [
+"About 2.6 million years ago",
+"About 4.4 million years ago",
+"About 0.78 million years ago",
+"About 1.4 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0375"
+},
+{
+"category": "Earth history",
+"q": "The Quaternary Period belongs to which era?",
+"choices": [
+"Cenozoic",
+"Mesozoic",
+"Paleozoic",
+"Proterozoic"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0376"
+},
+{
+"category": "Earth history",
+"q": "About when did the Hadean Eon begin?",
+"choices": [
+"About 4.6 billion years ago",
+"About 12 billion years ago",
+"About 2.5 billion years ago",
+"About 7.7 billion years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0377"
+},
+{
+"category": "Earth history",
+"q": "About when did the Archean Eon begin?",
+"choices": [
+"About 4 billion years ago",
+"About 2.2 billion years ago",
+"About 10 billion years ago",
+"About 6.8 billion years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0378"
+},
+{
+"category": "Earth history",
+"q": "About when did the Phanerozoic Eon begin?",
+"choices": [
+"About 540 million years ago",
+"About 918 million years ago",
+"About 162 million years ago",
+"About 297 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0379"
+},
+{
+"category": "Earth history",
+"q": "About when did the Mesozoic Era begin?",
+"choices": [
+"About 252 million years ago",
+"About 428 million years ago",
+"About 655 million years ago",
+"About 139 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0380"
+},
+{
+"category": "Earth history",
+"q": "About when did the Cenozoic Era begin?",
+"choices": [
+"About 66 million years ago",
+"About 36.3 million years ago",
+"About 112 million years ago",
+"About 19.8 million years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0381"
+},
+{
+"category": "Earth history",
+"q": "About when did the Paleozoic Era begin?",
+"choices": [
+"About 540 million years ago",
+"About 162 million years ago",
+"About 297 million years ago",
+"About 1.4 billion years ago"
+],
+"answer": 0,
+"sources": [
+"ICS",
+"EAH"
+],
+"id": "sb-0382"
+}
+]
+}

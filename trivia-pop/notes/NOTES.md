@@ -42,3 +42,13 @@ Owner's decision: use the episodes as primary source plus one secondary, and tag
 The episodes were not watched: Claude in Chrome was not connected. "Episode text" means fan transcripts, excerpts or quoted dialogue.
 Most transcript pages failed to load (episode 3 loaded in full), so only 13 questions were added. Some rest on search excerpts, not the whole page.
 Next: retry with Claude in Chrome on the official YouTube captions, or supply transcript files; then each episode can be mined in full.
+
+## SolarBalls - Earth and Space (2026-12-30)
+- 382 questions, 9 categories, 0 validator errors. Short of the 500 target by 118; not padded. Not tagged beta.
+- Numbers: Celestia, Stellarium and nasa-data-scraper catalogs, kept only when 2+ agree. All likely draw on JPL/IAU data upstream, so agreement is weaker evidence than it looks.
+- Period, era and eon ages: ICS chart data and Earth@Home. Epoch and Precambrian-period ages left out (no independent second source).
+- Prose: tools/sources/solarballs_facts.psv. Many pages were read as search-result excerpts, not in full. Some secondary sources are small study sites of unknown upstream.
+- Theme only: no questions depend on the show.
+- Spot check: 30 sampled answers reviewed by eye for plausibility; NOT checked against an unused source.
+- Rebuild: python3 -I tools/build_solarballs.py <datasets dir> libraries
+- Next: replace the weaker study-site sources; add ecosystem, climate and small-body questions.

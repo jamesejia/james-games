@@ -1,0 +1,126 @@
+# topic|question|answer|wrong1;wrong2;wrong3|source ids  (each id's text was read and states the fact)
+P|What is Earth's rigid outer shell, broken into moving plates, called?|The lithosphere|The asthenosphere;The outer core;The troposphere|NGV,LS
+P|The lithosphere is made of the crust and which other part?|The uppermost mantle|The outer core;The lower mantle;The inner core|NGB,LS
+P|What are the three main types of plate boundary?|Convergent, divergent and transform|Igneous, sedimentary and metamorphic;Oceanic, coastal and polar;Primary, secondary and tertiary|NGS,SEG
+P|At which type of boundary do two plates move apart?|Divergent|Convergent;Transform;Passive|NGS,A2Z
+P|At which type of boundary do plates collide?|Convergent|Divergent;Transform;Passive|NGS,LS
+P|At which type of boundary do two plates slide past each other?|Transform|Convergent;Divergent;Collisional|NGB,NGS
+P|What is it called when one plate dives beneath another?|Subduction|Sedimentation;Erosion;Convection|NGV,NGS
+P|Where does most of the world's earthquake activity happen?|At or near plate boundaries|In the middle of plates;Only at the poles;Evenly everywhere|USGS,A2Z
+P|Which motion in the mantle is thought to help drive the plates?|Convection currents|Ocean tides;The solar wind;The magnetic field|USGS,NGM
+P|Compared with continental lithosphere, oceanic lithosphere is what?|Denser|Less dense;Made of lighter minerals;Identical in density|USGS,FW
+P|What landform often runs along a divergent boundary on the ocean floor?|A mid-ocean ridge|A deep trench;A fold mountain belt;A river delta|NGB,DL
+P|The San Andreas Fault is an example of which boundary type?|Transform|Divergent;Convergent;Subduction|SEG,FW
+P|What is the deepest ocean trench on Earth?|The Mariana Trench|The Puerto Rico Trench;The Java Trench;The Peru-Chile Trench|SEG,RM
+P|The Mariana Trench is in which ocean?|Pacific|Atlantic;Indian;Arctic|SEG,RM
+P|The Mid-Atlantic Ridge is an example of which boundary type?|Divergent|Convergent;Transform;Subduction|SEG,DL
+P|The Himalayas are still growing because India is pushing into which plate?|The Eurasian Plate|The African Plate;The Pacific Plate;The Antarctic Plate|A2Z,RM
+P|Who proposed the idea of continental drift in the early 1900s?|Alfred Wegener|Charles Darwin;Isaac Newton;James Hutton|SC,DL
+P|What is the name of the ancient supercontinent Wegener proposed?|Pangaea|Atlantis;Eurasia;Antarctica|RM,DL
+P|About when did Pangaea begin to break apart?|About 200 million years ago|About 2,000 years ago;About 2 million years ago;About 3 billion years ago|SC,DL
+P|The East African Rift is an example of what?|A divergent boundary|A convergent boundary;A transform fault;An ocean trench|NGS,A2Z
+P|The belt of frequent earthquakes and volcanoes around the Pacific is called what?|The Ring of Fire|The Horse Latitudes;The Mid-Ocean Ridge;The Coral Triangle|A2Z,SCR
+H|About how old is Earth?|About 4.5 billion years|About 6 million years;About 450 million years;About 14 billion years|WPG,MTG
+H|The largest known mass extinction came at the end of which period?|Permian|Cretaceous;Ordovician;Triassic|AST,WPG
+H|The mass extinction that ended the non-avian dinosaurs happened about when?|66 million years ago|6 million years ago;252 million years ago;650 million years ago|MTG,FIVE
+H|The boundary at the end of the Cretaceous leads into which period?|Paleogene|Jurassic;Permian;Triassic|GI,MTG
+H|How many major mass extinctions are usually counted?|Five|Two;Ten;Twenty|EBS,GI
+H|Dinosaurs first appeared during which period?|Triassic|Cambrian;Permian;Paleogene|EAH,WPG
+H|An asteroid impact near which place is linked to the end-Cretaceous extinction?|The Yucatán Peninsula|Siberia;Antarctica;Iceland|MTG,WPG
+H|Massive volcanic eruptions in which region are linked to the end-Permian extinction?|Siberia|Iceland;Hawaii;Italy|AST,GSC
+H|"Snowball Earth" glaciations are linked to which period?|Cryogenian|Jurassic;Devonian;Neogene|MTG,WPG
+H|Which organization maintains the official geologic time scale?|International Commission on Stratigraphy|World Meteorological Organization;International Astronomical Union;United Nations|PB,WPG
+S|What process powers the Sun?|Nuclear fusion|Chemical burning;Nuclear fission;Friction|NASAS,NG
+S|In its core the Sun fuses hydrogen into what?|Helium|Oxygen;Carbon;Iron|NASAS,NG
+S|Which layer of the Sun is the hottest?|The core|The photosphere;The chromosphere;The convective zone|NASAS,CK
+S|About how hot is the Sun's core?|About 15 million °C|About 15,000 °C;About 150,000 °C;About 15 billion °C|NASAS,NG
+S|What is the visible "surface" of the Sun called?|Photosphere|Corona;Core;Radiative zone|NASAS,CK
+S|What is the outermost part of the Sun's atmosphere?|Corona|Photosphere;Chromosphere;Core|NASAS,CK
+S|Which layer lies just above the photosphere?|Chromosphere|Corona;Radiative zone;Core|NASAS,CK
+S|How does the corona's temperature compare with the surface below?|It is much hotter|It is much colder;It is the same;It is below freezing|NASAS,CK
+S|Which list gives the Sun's interior layers from the center outward?|Core, radiative zone, convective zone|Convective zone, core, radiative zone;Radiative zone, core, convective zone;Corona, core, photosphere|NG,CK
+S|What two elements make up most of the Sun?|Hydrogen and helium|Oxygen and silicon;Iron and nickel;Nitrogen and oxygen|NASAS,EBSS
+S|About how long is one solar activity cycle?|11 years|1 year;76 years;500 years|NASAS,NG
+S|About how old is the Sun?|About 4.5 billion years|About 45 million years;About 450,000 years;About 14 billion years|NASAS,NG
+S|About how far is the Sun from Earth?|About 150 million km|About 15 million km;About 1.5 billion km;About 384,000 km|NASAS,NG
+S|About how much wider than Earth is the Sun?|About 100 times or a bit more|About 2 times;About 10 times;About 1,000 times|NASAS,NG
+S|About how many Earth masses does the Sun equal?|About 330,000|About 330;About 3,300;About 330 million|NASAS,NG
+S|Which part of the Sun rotates fastest?|The equator|The poles;All parts rotate equally;Neither, it does not rotate|NASAS,NG
+S|About how long does the Sun's equator take to rotate once?|About 25 Earth days|About 25 hours;About 1 year;About 250 days|NASAS,NG
+S|About how long does the Sun take to orbit the center of the Milky Way once?|About 230 million years|About 1 year;About 26,000 years;About 4.5 billion years|NASAS,NG
+S|About how hot is the Sun's photosphere?|About 5,500 to 6,000 °C|About 500 °C;About 1 million °C;About 15 million °C|NASAS,NG
+S|What is the closest star to the Sun?|Proxima Centauri|Sirius;Polaris;Betelgeuse|NASAS,NG
+S|In which layer of the Sun does nuclear fusion take place?|The core|The corona;The photosphere;The convective zone|NASAS,NG
+C|Which gas is most abundant in Earth's atmosphere?|Nitrogen|Oxygen;Carbon dioxide;Argon|NOAAJ,OH
+C|About what percentage of the atmosphere is oxygen?|About 21%|About 78%;About 1%;About 50%|OH,IU
+C|About what percentage of the atmosphere is nitrogen?|About 78%|About 21%;About 50%;About 95%|OH,IU
+C|What is the third most abundant gas in dry air?|Argon|Carbon dioxide;Helium;Methane|NOAAG,IU
+C|In which atmospheric layer does most weather happen?|Troposphere|Stratosphere;Mesosphere;Thermosphere|NOAAL,NASAAT
+C|Which is the lowest layer of the atmosphere?|Troposphere|Stratosphere;Exosphere;Mesosphere|NOAAL,UCAR
+C|Which layer lies directly above the troposphere?|Stratosphere|Mesosphere;Thermosphere;Exosphere|NASAAT,UCAR
+C|Which layer lies directly above the stratosphere?|Mesosphere|Thermosphere;Troposphere;Exosphere|NASAAT,UCAR
+C|Which layer sits between the mesosphere and the exosphere?|Thermosphere|Stratosphere;Troposphere;Ionosphere only|NOAAL,NASAAT
+C|What is the outermost layer of the atmosphere?|Exosphere|Thermosphere;Mesosphere;Stratosphere|NOAAL,UCAR
+C|Which layer contains the ozone layer?|Stratosphere|Troposphere;Mesosphere;Exosphere|NASAAT,UCAR
+C|In the troposphere, what happens to temperature as you climb?|It falls|It rises;It stays constant;It doubles|NOAAL,NASAAT
+C|In the stratosphere, what happens to temperature as you climb?|It rises|It falls;It stays constant;It drops to absolute zero|NOAAL,NASAAT
+C|Why does the stratosphere warm with height?|Ozone absorbs ultraviolet light|It is closer to the Moon;Volcanoes heat it;Friction from satellites|NASAAT,UCAR2
+C|Which gas in the stratosphere blocks much of the Sun's ultraviolet light?|Ozone|Nitrogen;Argon;Neon|NASAAT,IU
+C|What do greenhouse gases do?|Trap heat near Earth's surface|Block all sunlight;Create gravity;Cool the core|NASAG,IU
+C|Which of these is a greenhouse gas?|Water vapor|Argon;Nitrogen;Oxygen|NASAG,IU
+C|Without the greenhouse effect, Earth would be what?|Much colder|Much hotter;Unchanged;Without oxygen|OH,IU
+E|What is each feeding position in a food chain called?|A trophic level|A biome;A niche;A habitat|LMU,NCS
+E|Which organisms make up the first trophic level?|Producers|Herbivores;Top predators;Decomposers|SA,STU
+E|What does a primary consumer eat?|Producers|Secondary consumers;Only decomposers;Top predators|STU,SA
+E|What is a network of interconnected food chains called?|A food web|A food pyramid;A nutrient cycle;A population|PEA,SA
+E|Organisms that make their own food are called what?|Autotrophs|Heterotrophs;Detritivores;Parasites|PEA2,RLC
+E|Organisms that depend on other organisms for food are called what?|Heterotrophs|Autotrophs;Producers;Photosynthesizers|RLC,PEA2
+E|In ecosystems, matter is recycled but what is steadily lost between levels?|Usable energy|Carbon atoms;Nitrogen atoms;Water molecules|PEA,SA
+E|Why are there usually fewer top predators than producers?|Less energy is available at each higher level|Predators cannot reproduce;Producers eat predators;Sunlight only reaches predators|SA,LMU
+E|Which process removes carbon dioxide from the air and makes organic carbon?|Photosynthesis|Respiration;Combustion;Erosion|OSB,LIB
+E|Which process returns carbon from living things to the air as carbon dioxide?|Respiration|Photosynthesis;Nitrogen fixation;Condensation|OSB,LIB
+E|What converts nitrogen gas into forms living things can use?|Nitrogen fixation|Photosynthesis;Transpiration;Fermentation|OSB,LIB
+E|Which organisms carry out most biological nitrogen fixation?|Bacteria|Mushrooms;Mosses;Insects|OSB,LMUB
+E|What is the main reservoir of nitrogen, as a gas, that must be "fixed" before use?|The atmosphere|The Sun;Granite;The ozone layer|OSB,LMUB
+E|Photosynthesis turns solar energy into what kind of energy?|Chemical energy|Nuclear energy;Magnetic energy;Sound energy|VSB,LIB
+E|Which process turns nitrate back into nitrogen gas?|Denitrification|Nitrogen fixation;Assimilation;Evaporation|VSB,SS
+E|What is the movement of nutrients between living things and the environment called?|A biogeochemical cycle|A food chain;A succession;A trophic cascade|IEN,PEA
+D|How many planets does the Solar System have?|Eight|Seven;Nine;Twelve|NASAF,KID
+D|The Kuiper Belt lies beyond the orbit of which planet?|Neptune|Jupiter;Saturn;Mars|NASAK,LUM
+D|What is the largest object in the asteroid belt?|Ceres|Vesta;Pallas;Hygiea|LUM,SF
+D|The distant spherical shell of icy bodies around the Solar System is called what?|The Oort Cloud|The Kuiper Belt;The asteroid belt;The ring system|NASAO,LUM
+D|Long-period comets are thought to come mainly from where?|The Oort Cloud|The asteroid belt;Jupiter's moons;The Sun|LUM,SF
+D|Short-period comets mostly come from where?|The Kuiper Belt region|The Oort Cloud;The asteroid belt;Mercury's orbit|LUM,SF
+M|Which moon has an atmosphere thicker than Earth's?|Titan|Europa;The Moon;Callisto|OSX,WPE
+M|What gas makes up most of Titan's atmosphere?|Nitrogen|Oxygen;Carbon dioxide;Helium|LASP,ARX
+M|Neptune's moon Triton has geysers that erupt mainly what?|Nitrogen|Liquid water;Sulfur dioxide;Molten iron|OSX,AW
+M|Which Saturn moon shoots water-rich plumes from "tiger stripes"?|Enceladus|Mimas;Iapetus;Rhea|ASTN,WPSAT
+M|Io's thin atmosphere is mainly which gas, from its volcanoes?|Sulfur dioxide|Oxygen;Nitrogen;Hydrogen|AW,LA
+N|Which planet is the hottest on average?|Venus|Mercury;Mars;Jupiter|NASAT,NEU
+N|Venus is hotter than Mercury mainly because of what?|A thick atmosphere trapping heat|Being closer to the Sun;Nuclear fusion;Its many moons|NEU,TUE
+N|Which planet has the famous storm called the Great Red Spot?|Jupiter|Saturn;Neptune;Mars|NASAT,GEO
+N|Which planet's axis is tilted about 98 degrees, so it spins on its side?|Uranus|Neptune;Saturn;Venus|SPN,GEO
+N|Which planet is home to Olympus Mons?|Mars|Venus;Earth;Mercury|NEU,TUE
+N|Which planet has the strongest winds?|Neptune|Mercury;Mars;Earth|TUE,GEO
+N|What gives Mars its red color?|Iron oxide (rust)|Sulfur clouds;Copper;Red algae|KID,TUE
+N|What gas makes up most of Venus's thick atmosphere?|Carbon dioxide|Nitrogen;Oxygen;Hydrogen|NEU,ORR
+C|How many major layers does Earth's atmosphere have?|Five|Two;Three;Nine|NOAAL,NASAAT
+C|Which list gives the atmosphere's layers from the ground up?|Troposphere, stratosphere, mesosphere|Stratosphere, troposphere, mesosphere;Mesosphere, stratosphere, troposphere;Troposphere, mesosphere, stratosphere|NASAAT,UCAR
+C|Which layer absorbs high-energy X-rays and ultraviolet light, heating it strongly?|Thermosphere|Troposphere;Mesosphere;The ground layer|NOAAL,UCAR2
+C|Why would the very hot thermosphere still feel cold to your skin?|There are too few molecules to pass on much heat|It is always in shadow;It is full of ice;Gravity removes heat|NOAAL,UCAR2
+C|The top of the stratosphere is roughly how high?|About 50 km|About 5 km;About 500 km;About 5,000 km|NOAAL,UCAR
+P|About how fast do tectonic plates typically move?|A few centimeters per year|A few meters per day;A few kilometers per year;A few millimeters per century|NGS,NGM
+P|When two ocean plates converge and one sinks, what forms on the seafloor?|A deep trench|A mid-ocean ridge;A rift valley;A coral atoll|SEG,RM
+P|At which kind of boundary is new crust created?|Divergent|Convergent;Transform;Collision|NGV,A2Z
+P|What often develops near a convergent boundary where subduction occurs?|A chain of volcanoes|A rift valley;A mid-ocean ridge;A river delta|NGB,RM
+P|When Pangaea split, what was the southern landmass called?|Gondwanaland|Laurasia;Eurasia;Panthalassa|SC,DL
+P|When Pangaea split, what was the northern landmass called?|Laurasia|Gondwanaland;Antarctica;Panthalassa|SC,DL
+S|What kind of star is the Sun often called?|A yellow dwarf|A red supergiant;A neutron star;A white dwarf|NASAS,NG
+S|What happens to the Sun's magnetic field about every 11 years?|It reverses polarity|It disappears forever;It doubles the Sun's size;Nothing ever changes|NASAS,NG
+S|About how far away is Proxima Centauri, the nearest star beyond the Sun?|About 4.24 light-years|About 8 light-minutes;About 424 light-years;About 42,000 light-years|NASAS,NG
+E|Where does most of the energy that enters food webs first come from?|The Sun|The Moon;Rocks;Wind|RLC,LIB
+E|What mainly limits how long a food chain can be?|Energy lost at each level|The number of rocks;The length of the day;The color of the producers|LMU,NCS
+E|Can one species feed at more than one trophic level?|Yes, for example omnivores|No, never;Only producers can;Only decomposers in winter|STU,LMU
+E|In the carbon cycle, carbon in the atmosphere is mostly in what form?|Carbon dioxide|Pure diamond;Table sugar;Carbon steel|OSB,SS
+E|Burning fossil fuels returns carbon to the air mainly as what?|Carbon dioxide|Nitrogen gas;Ozone;Argon|OSB,SS
+E|Which of these is one of the major biogeochemical cycles?|The water cycle|The lunar cycle;The sunspot cycle;The business cycle|SS,PEA
